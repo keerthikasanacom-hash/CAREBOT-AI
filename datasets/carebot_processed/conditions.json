@@ -1,0 +1,356 @@
+[
+ {
+  "name": "Acid Reflux (GERD)",
+  "ddxplus_name": "GERD",
+  "icd10": "K21",
+  "ddxplus_severity": 3
+ },
+ {
+  "name": "Acute Dystonic Reaction",
+  "ddxplus_name": "Acute dystonic reactions",
+  "icd10": "G24.02",
+  "ddxplus_severity": 2
+ },
+ {
+  "name": "Acute HIV Infection",
+  "ddxplus_name": "HIV (initial infection)",
+  "icd10": "B20",
+  "ddxplus_severity": 3
+ },
+ {
+  "name": "Acute Laryngitis",
+  "ddxplus_name": "Acute laryngitis",
+  "icd10": "J04.0",
+  "ddxplus_severity": 4
+ },
+ {
+  "name": "Acute Pulmonary Edema",
+  "ddxplus_name": "Acute pulmonary edema",
+  "icd10": "J81.0",
+  "ddxplus_severity": 1
+ },
+ {
+  "name": "Acute Sinusitis",
+  "ddxplus_name": "Acute rhinosinusitis",
+  "icd10": "j01",
+  "ddxplus_severity": 4
+ },
+ {
+  "name": "Allergic Rhinitis (Hay Fever)",
+  "ddxplus_name": "Allergic sinusitis",
+  "icd10": "J30",
+  "ddxplus_severity": 4
+ },
+ {
+  "name": "Anaphylaxis (Severe Allergic Reaction)",
+  "ddxplus_name": "Anaphylaxis",
+  "icd10": "T78.0",
+  "ddxplus_severity": 1
+ },
+ {
+  "name": "Anemia",
+  "ddxplus_name": "Anemia",
+  "icd10": "D64.9",
+  "ddxplus_severity": 4
+ },
+ {
+  "name": "Asthma Attack (Bronchospasm)",
+  "ddxplus_name": "Bronchospasm / acute asthma exacerbation",
+  "icd10": "J45",
+  "ddxplus_severity": 3
+ },
+ {
+  "name": "Atrial Fibrillation",
+  "ddxplus_name": "Atrial fibrillation",
+  "icd10": "I48.91",
+  "ddxplus_severity": 3
+ },
+ {
+  "name": "Boerhaave Syndrome (Esophageal Rupture)",
+  "ddxplus_name": "Boerhaave",
+  "icd10": "K22.3",
+  "ddxplus_severity": 2
+ },
+ {
+  "name": "Bronchiectasis",
+  "ddxplus_name": "Bronchiectasis",
+  "icd10": "J47",
+  "ddxplus_severity": 3
+ },
+ {
+  "name": "Bronchiolitis",
+  "ddxplus_name": "Bronchiolitis",
+  "icd10": "j21",
+  "ddxplus_severity": 3
+ },
+ {
+  "name": "Bronchitis",
+  "ddxplus_name": "Bronchitis",
+  "icd10": "j40",
+  "ddxplus_severity": 4
+ },
+ {
+  "name": "COPD Flare-up",
+  "ddxplus_name": "Acute COPD exacerbation / infection",
+  "icd10": "j44.1",
+  "ddxplus_severity": 3
+ },
+ {
+  "name": "Chagas Disease",
+  "ddxplus_name": "Chagas",
+  "icd10": "B57",
+  "ddxplus_severity": 3
+ },
+ {
+  "name": "Chronic Sinusitis",
+  "ddxplus_name": "Chronic rhinosinusitis",
+  "icd10": "j32",
+  "ddxplus_severity": 5
+ },
+ {
+  "name": "Cluster Headache",
+  "ddxplus_name": "Cluster headache",
+  "icd10": "g44.009",
+  "ddxplus_severity": 3
+ },
+ {
+  "name": "Croup",
+  "ddxplus_name": "Croup",
+  "icd10": "J05.0",
+  "ddxplus_severity": 2
+ },
+ {
+  "name": "Ebola Virus Disease",
+  "ddxplus_name": "Ebola",
+  "icd10": "a98.4",
+  "ddxplus_severity": 1
+ },
+ {
+  "name": "Epiglottitis",
+  "ddxplus_name": "Epiglottitis",
+  "icd10": "J05.1",
+  "ddxplus_severity": 2
+ },
+ {
+  "name": "Guillain-Barre Syndrome",
+  "ddxplus_name": "Guillain-Barr\u00e9 syndrome",
+  "icd10": "G61.0",
+  "ddxplus_severity": 2
+ },
+ {
+  "name": "Influenza",
+  "ddxplus_name": "Influenza",
+  "icd10": "j11.1",
+  "ddxplus_severity": 3
+ },
+ {
+  "name": "Inguinal Hernia",
+  "ddxplus_name": "Inguinal hernia",
+  "icd10": "K40",
+  "ddxplus_severity": 3
+ },
+ {
+  "name": "Laryngospasm",
+  "ddxplus_name": "Larygospasm",
+  "icd10": "J38.5",
+  "ddxplus_severity": 1
+ },
+ {
+  "name": "Localized Edema (Swelling)",
+  "ddxplus_name": "Localized edema",
+  "icd10": "R60.0",
+  "ddxplus_severity": 4
+ },
+ {
+  "name": "Lupus (SLE)",
+  "ddxplus_name": "SLE",
+  "icd10": "M32",
+  "ddxplus_severity": 4
+ },
+ {
+  "name": "Middle Ear Infection (Otitis Media)",
+  "ddxplus_name": "Acute otitis media",
+  "icd10": "H66.90",
+  "ddxplus_severity": 4
+ },
+ {
+  "name": "Myasthenia Gravis",
+  "ddxplus_name": "Myasthenia gravis",
+  "icd10": "G70.0",
+  "ddxplus_severity": 3
+ },
+ {
+  "name": "Myocarditis",
+  "ddxplus_name": "Myocarditis",
+  "icd10": "I51.4",
+  "ddxplus_severity": 2
+ },
+ {
+  "name": "Panic Attack",
+  "ddxplus_name": "Panic attack",
+  "icd10": "f41",
+  "ddxplus_severity": 5
+ },
+ {
+  "name": "Pericarditis",
+  "ddxplus_name": "Pericarditis",
+  "icd10": "I30",
+  "ddxplus_severity": 4
+ },
+ {
+  "name": "Pneumonia",
+  "ddxplus_name": "Pneumonia",
+  "icd10": "j17, j18",
+  "ddxplus_severity": 3
+ },
+ {
+  "name": "Possible Heart Attack (NSTEMI / STEMI)",
+  "ddxplus_name": "Possible NSTEMI / STEMI",
+  "icd10": "I21",
+  "ddxplus_severity": 1
+ },
+ {
+  "name": "Possible Lung Tumor (Pulmonary Neoplasm)",
+  "ddxplus_name": "Pulmonary neoplasm",
+  "icd10": "c34",
+  "ddxplus_severity": 3
+ },
+ {
+  "name": "Possible Pancreatic Tumor (Pancreatic Neoplasm)",
+  "ddxplus_name": "Pancreatic neoplasm",
+  "icd10": "c25",
+  "ddxplus_severity": 3
+ },
+ {
+  "name": "Pulmonary Embolism",
+  "ddxplus_name": "Pulmonary embolism",
+  "icd10": "i26",
+  "ddxplus_severity": 2
+ },
+ {
+  "name": "Sarcoidosis",
+  "ddxplus_name": "Sarcoidosis",
+  "icd10": "d86",
+  "ddxplus_severity": 4
+ },
+ {
+  "name": "Scombroid Food Poisoning",
+  "ddxplus_name": "Scombroid food poisoning",
+  "icd10": "T61.1",
+  "ddxplus_severity": 2
+ },
+ {
+  "name": "Spontaneous Pneumothorax (Collapsed Lung)",
+  "ddxplus_name": "Spontaneous pneumothorax",
+  "icd10": "J93",
+  "ddxplus_severity": 2
+ },
+ {
+  "name": "Spontaneous Rib Fracture",
+  "ddxplus_name": "Spontaneous rib fracture",
+  "icd10": "S22.9",
+  "ddxplus_severity": 3
+ },
+ {
+  "name": "Stable Angina",
+  "ddxplus_name": "Stable angina",
+  "icd10": "I20.9",
+  "ddxplus_severity": 2
+ },
+ {
+  "name": "Supraventricular Tachycardia (PSVT)",
+  "ddxplus_name": "PSVT",
+  "icd10": "I47.1",
+  "ddxplus_severity": 2
+ },
+ {
+  "name": "Tuberculosis",
+  "ddxplus_name": "Tuberculosis",
+  "icd10": "a15",
+  "ddxplus_severity": 3
+ },
+ {
+  "name": "Unstable Angina",
+  "ddxplus_name": "Unstable angina",
+  "icd10": "I20.0",
+  "ddxplus_severity": 2
+ },
+ {
+  "name": "Upper Respiratory Infection (Common Cold)",
+  "ddxplus_name": "URTI",
+  "icd10": "j06.9",
+  "ddxplus_severity": 5
+ },
+ {
+  "name": "Viral Pharyngitis (Sore Throat)",
+  "ddxplus_name": "Viral pharyngitis",
+  "icd10": "J02.9",
+  "ddxplus_severity": 4
+ },
+ {
+  "name": "Whooping Cough (Pertussis)",
+  "ddxplus_name": "Whooping cough",
+  "icd10": "A37",
+  "ddxplus_severity": 4
+ },
+ {
+  "name": "Dengue Fever",
+  "icd10": "A90",
+  "source": "CareBot extension"
+ },
+ {
+  "name": "Malaria",
+  "icd10": "B54",
+  "source": "CareBot extension"
+ },
+ {
+  "name": "Typhoid Fever",
+  "icd10": "A01.0",
+  "source": "CareBot extension"
+ },
+ {
+  "name": "Chikungunya",
+  "icd10": "A92.0",
+  "source": "CareBot extension"
+ },
+ {
+  "name": "Migraine",
+  "icd10": "G43",
+  "source": "CareBot extension"
+ },
+ {
+  "name": "Tension-Type Headache",
+  "icd10": "G44.2",
+  "source": "CareBot extension"
+ },
+ {
+  "name": "Urinary Tract Infection (UTI)",
+  "icd10": "N39.0",
+  "source": "CareBot extension"
+ },
+ {
+  "name": "Gastroenteritis (Stomach Flu / Food Poisoning)",
+  "icd10": "A09",
+  "source": "CareBot extension"
+ },
+ {
+  "name": "Viral Hepatitis (Hepatitis A/E, Jaundice)",
+  "icd10": "B15",
+  "source": "CareBot extension"
+ },
+ {
+  "name": "Possible Diabetes (needs a blood sugar test)",
+  "icd10": "E11",
+  "source": "CareBot extension"
+ },
+ {
+  "name": "Chickenpox",
+  "icd10": "B01",
+  "source": "CareBot extension"
+ },
+ {
+  "name": "Measles",
+  "icd10": "B05",
+  "source": "CareBot extension"
+ }
+]

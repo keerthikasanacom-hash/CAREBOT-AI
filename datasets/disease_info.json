@@ -1,0 +1,1879 @@
+{
+  "Acid Reflux (GERD)": {
+    "description": "Stomach acid repeatedly flows back into the food pipe (esophagus), causing heartburn, a sour taste and sometimes chest discomfort or cough.",
+    "typical_course": "Long-term but very manageable. Lifestyle changes and antacids often bring relief within days to weeks.",
+    "urgency": "self_care",
+    "precautions": [
+      "Take an antacid from a pharmacist for quick relief, following the label",
+      "Sit or stand upright for at least 2-3 hours after eating",
+      "Keep a short diary of foods that trigger your symptoms"
+    ],
+    "home_remedies": [
+      "Eat smaller, more frequent meals instead of large ones",
+      "Sip water or a small glass of cold milk to ease burning",
+      "Chew sugar-free gum after meals to increase saliva",
+      "Raise the head of your bed by 10-15 cm (blocks under the legs, not extra pillows)"
+    ],
+    "avoid": [
+      "Lying down or going to bed within 3 hours of eating",
+      "Spicy, fatty or fried foods, chocolate, mint, caffeine and fizzy drinks if they trigger symptoms",
+      "Alcohol and smoking",
+      "Tight belts or clothing around the waist"
+    ],
+    "see_doctor_if": [
+      "Heartburn happens more than twice a week or lasts over 2-3 weeks despite changes",
+      "You need antacids most days",
+      "You have a long-lasting cough or hoarse voice",
+      "You are over 55 and the symptoms are new"
+    ],
+    "emergency_signs": [
+      "Chest pain with sweating, breathlessness, or pain spreading to the arm or jaw (could be the heart)",
+      "Vomiting blood or material that looks like coffee grounds",
+      "Black, tarry stools",
+      "Food getting stuck when swallowing"
+    ],
+    "specialty": "Gastroenterology",
+    "severity": "Low",
+    "icd10": "K21"
+  },
+  "Acute Dystonic Reaction": {
+    "description": "Sudden, involuntary muscle spasms (neck twisting, eyes rolling up, jaw or tongue spasms), usually triggered by certain medications such as antipsychotics or anti-nausea drugs.",
+    "typical_course": "Frightening but usually reverses within minutes to hours once treated with medication.",
+    "urgency": "urgent",
+    "precautions": [
+      "Get medical care today - it is quickly treatable with an injection or tablets",
+      "Bring or list every medicine taken in the last week",
+      "Stay with someone until you are seen"
+    ],
+    "home_remedies": [],
+    "avoid": [
+      "Taking another dose of the suspected medicine until a doctor reviews it",
+      "Driving yourself to get care"
+    ],
+    "see_doctor_if": [
+      "Spasms come back after treatment",
+      "You need to keep taking the medicine that caused it - ask about alternatives"
+    ],
+    "emergency_signs": [
+      "Difficulty breathing or swallowing",
+      "Throat or tongue spasms affecting the airway",
+      "Severe confusion or high fever with stiff muscles"
+    ],
+    "specialty": "Emergency Medicine",
+    "severity": "High",
+    "icd10": "G24.02"
+  },
+  "Acute HIV Infection": {
+    "description": "The early stage of HIV infection, 2-4 weeks after exposure, often causing a flu-like illness with fever, rash, sore throat, swollen glands and mouth ulcers.",
+    "typical_course": "Early symptoms usually fade in 1-4 weeks, but the infection stays. Modern treatment is highly effective and allows a normal life expectancy.",
+    "urgency": "soon",
+    "precautions": [
+      "Get an HIV test - early diagnosis and treatment work very well",
+      "If the possible exposure was within the last 72 hours, go today and ask about PEP (post-exposure medicine)",
+      "Use condoms and don't share needles until you know your result"
+    ],
+    "home_remedies": [
+      "Rest and drink plenty of fluids",
+      "Use paracetamol for fever or aches as directed",
+      "Rinse with warm salt water for mouth sores"
+    ],
+    "avoid": [
+      "Unprotected sex until you have been tested",
+      "Sharing needles, razors or toothbrushes",
+      "Donating blood until tested"
+    ],
+    "see_doctor_if": [
+      "You had a possible exposure in the past few weeks - testing is confidential at sexual health clinics",
+      "Symptoms last more than 2 weeks"
+    ],
+    "emergency_signs": [
+      "Severe headache with stiff neck or confusion",
+      "Difficulty breathing"
+    ],
+    "specialty": "Infectious Disease",
+    "severity": "Medium",
+    "icd10": "B20"
+  },
+  "Acute Laryngitis": {
+    "description": "Inflammation of the voice box, usually from a viral infection or voice strain, causing a hoarse or lost voice and throat irritation.",
+    "typical_course": "Usually improves on its own within 1-2 weeks.",
+    "urgency": "self_care",
+    "precautions": [
+      "Rest your voice as much as possible",
+      "Drink plenty of fluids to keep your throat moist"
+    ],
+    "home_remedies": [
+      "Inhale steam from a bowl of hot water or a hot shower",
+      "Drink warm fluids such as tea with honey",
+      "Use a humidifier, especially at night",
+      "Suck on lozenges"
+    ],
+    "avoid": [
+      "Whispering - it strains the voice more than speaking softly",
+      "Smoking and smoky rooms",
+      "Shouting or singing",
+      "Alcohol and lots of caffeine, which dry the throat"
+    ],
+    "see_doctor_if": [
+      "Hoarseness lasts more than 3 weeks",
+      "You cough up blood",
+      "You have a lump in your neck or trouble swallowing"
+    ],
+    "emergency_signs": [
+      "Difficulty breathing",
+      "A high-pitched sound when breathing in",
+      "Drooling or being unable to swallow saliva"
+    ],
+    "specialty": "ENT (Otolaryngology)",
+    "severity": "Low",
+    "icd10": "J04.0"
+  },
+  "Acute Pulmonary Edema": {
+    "description": "Fluid builds up in the lungs, usually because the heart is not pumping well, causing severe breathlessness, breathlessness when lying flat, and sometimes frothy sputum.",
+    "typical_course": "A medical emergency that needs hospital treatment; it usually improves quickly with the right medicines.",
+    "urgency": "emergency",
+    "precautions": [
+      "Call your local emergency number now",
+      "Sit upright with your legs hanging down while you wait",
+      "Loosen tight clothing and stay as calm as possible",
+      "Have your list of heart and blood-pressure medicines ready"
+    ],
+    "home_remedies": [],
+    "avoid": [
+      "Lying flat",
+      "Waiting to see if it passes",
+      "Driving yourself to hospital"
+    ],
+    "see_doctor_if": [],
+    "emergency_signs": [
+      "Severe breathlessness, especially when lying down",
+      "Pink or frothy sputum",
+      "Blue lips, confusion or fainting"
+    ],
+    "specialty": "Emergency Medicine",
+    "severity": "High",
+    "icd10": "J81.0"
+  },
+  "Acute Sinusitis": {
+    "description": "Infection or inflammation of the sinuses, usually after a cold, causing facial pain or pressure, blocked nose and thick yellow or green nasal discharge.",
+    "typical_course": "Most cases clear in 1-2 weeks without antibiotics.",
+    "urgency": "self_care",
+    "precautions": [
+      "Rinse your nose with saline once or twice a day",
+      "Use paracetamol or ibuprofen for pain as directed",
+      "Rest and stay hydrated"
+    ],
+    "home_remedies": [
+      "Inhale steam, or hold a warm compress over the cheeks and forehead",
+      "Drink plenty of fluids to thin mucus",
+      "Sleep with your head slightly raised"
+    ],
+    "avoid": [
+      "Using decongestant nasal sprays for more than 3-5 days (they cause rebound blockage)",
+      "Smoking and smoky environments",
+      "Flying or diving while very blocked if you can avoid it"
+    ],
+    "see_doctor_if": [
+      "Symptoms last more than 10 days, or get worse after first improving",
+      "You have a high fever",
+      "You get sinusitis several times a year"
+    ],
+    "emergency_signs": [
+      "Swelling or redness around the eyes",
+      "Double vision or changes in vision",
+      "Severe headache, stiff neck or confusion"
+    ],
+    "specialty": "ENT (Otolaryngology)",
+    "severity": "Low",
+    "icd10": "J01"
+  },
+  "Allergic Rhinitis (Hay Fever)": {
+    "description": "An allergic reaction to things like pollen, dust mites or pet dander, causing sneezing, a runny or blocked nose and itchy, watery eyes.",
+    "typical_course": "Comes and goes with exposure or seasons; well controlled with avoidance and antihistamines or steroid nasal sprays.",
+    "urgency": "self_care",
+    "precautions": [
+      "Ask a pharmacist about a non-drowsy antihistamine or a steroid nasal spray",
+      "Work out your triggers (season, pets, dust) and reduce exposure"
+    ],
+    "home_remedies": [
+      "Rinse your nose with saline",
+      "Shower and change clothes after being outdoors on high-pollen days",
+      "Wash bedding weekly in hot water",
+      "Use a cool compress on itchy eyes"
+    ],
+    "avoid": [
+      "Opening windows or drying laundry outside on high-pollen days",
+      "Rubbing your eyes",
+      "Smoke and strong fumes"
+    ],
+    "see_doctor_if": [
+      "Over-the-counter treatments don't control symptoms",
+      "Symptoms disturb your sleep, work or study",
+      "You also wheeze or have asthma symptoms"
+    ],
+    "emergency_signs": [
+      "Swelling of the lips, tongue or throat",
+      "Difficulty breathing or wheezing that won't settle"
+    ],
+    "specialty": "ENT (Otolaryngology)",
+    "severity": "Low",
+    "icd10": "J30"
+  },
+  "Anaphylaxis (Severe Allergic Reaction)": {
+    "description": "A severe, rapid, potentially life-threatening allergic reaction that can cause throat or face swelling, difficulty breathing, hives, dizziness and collapse.",
+    "typical_course": "Can worsen within minutes. Usually responds quickly to adrenaline, but a second reaction can follow hours later, so hospital observation is needed.",
+    "urgency": "emergency",
+    "precautions": [
+      "Call your local emergency number now",
+      "Use an adrenaline auto-injector (e.g. EpiPen) right away if available - a second dose can be given after 5 minutes if no better",
+      "Lie down with legs raised; sit up only if breathing is difficult",
+      "Stay with the person and don't let them stand or walk"
+    ],
+    "home_remedies": [],
+    "avoid": [
+      "Waiting to see if antihistamine tablets work",
+      "Standing up suddenly, even if feeling better",
+      "Contact with the suspected trigger"
+    ],
+    "see_doctor_if": [
+      "After recovery: ask for an allergy referral and an adrenaline auto-injector prescription"
+    ],
+    "emergency_signs": [
+      "Swelling of the throat, tongue or lips",
+      "Wheezing, noisy breathing or trouble breathing",
+      "Feeling faint, confused or collapsing"
+    ],
+    "specialty": "Emergency Medicine",
+    "severity": "High",
+    "icd10": "T78.0"
+  },
+  "Anemia": {
+    "description": "A lack of healthy red blood cells or haemoglobin, so the body gets less oxygen, causing tiredness, pale skin, breathlessness and dizziness.",
+    "typical_course": "Depends on the cause; iron-deficiency anemia usually improves over 1-3 months of treatment.",
+    "urgency": "soon",
+    "precautions": [
+      "Book a doctor's visit for a blood test to confirm and find the cause",
+      "Note any heavy periods, black stools or blood in stool to tell the doctor",
+      "Get up slowly from sitting or lying to avoid dizziness"
+    ],
+    "home_remedies": [
+      "Eat iron-rich foods: leafy greens, lentils, beans, eggs, meat and fortified cereals",
+      "Pair iron-rich foods with vitamin C (citrus, tomatoes, guava)",
+      "Rest when you feel tired"
+    ],
+    "avoid": [
+      "Starting iron supplements without advice (too much iron is harmful)",
+      "Tea or coffee with meals - they reduce iron absorption"
+    ],
+    "see_doctor_if": [
+      "You feel tired and breathless for more than 2 weeks",
+      "Your periods are very heavy",
+      "You are losing weight without trying"
+    ],
+    "emergency_signs": [
+      "Chest pain or a racing heart",
+      "Fainting",
+      "Black stools or vomiting blood",
+      "Severe breathlessness at rest"
+    ],
+    "specialty": "Hematology",
+    "severity": "Medium",
+    "icd10": "D64.9"
+  },
+  "Asthma Attack (Bronchospasm)": {
+    "description": "A sudden tightening of the airways causing wheezing, coughing, chest tightness and shortness of breath.",
+    "typical_course": "Mild attacks often settle within an hour with a reliever inhaler; any attack means your asthma control should be reviewed.",
+    "urgency": "urgent",
+    "precautions": [
+      "Sit upright and stay calm",
+      "Take your reliever (usually blue) inhaler: 1 puff every 30-60 seconds, up to 10 puffs, ideally with a spacer",
+      "If you feel worse or no better after 10 puffs, call emergency services",
+      "See a doctor or nurse within 24-48 hours after any attack"
+    ],
+    "home_remedies": [
+      "Move away from triggers such as smoke, dust, pets or cold air",
+      "Take slow, steady breaths",
+      "Keep your inhaler with you at all times"
+    ],
+    "avoid": [
+      "Lying flat during an attack",
+      "Smoke, strong fumes and known triggers",
+      "Running out of your reliever inhaler"
+    ],
+    "see_doctor_if": [
+      "You need your reliever inhaler more than 3 times a week",
+      "Asthma wakes you at night",
+      "You have had an attack - your treatment may need adjusting"
+    ],
+    "emergency_signs": [
+      "The inhaler doesn't help or you need it every few minutes",
+      "Too breathless to speak in full sentences",
+      "Blue or grey lips, confusion or exhaustion"
+    ],
+    "specialty": "Pulmonology",
+    "severity": "High",
+    "icd10": "J45"
+  },
+  "Atrial Fibrillation": {
+    "description": "An irregular and often fast heart rhythm that can cause palpitations, breathlessness, dizziness and tiredness, and raises the risk of stroke.",
+    "typical_course": "Can come and go or be permanent. With treatment (rate control and often blood thinners) most people live normally.",
+    "urgency": "urgent",
+    "precautions": [
+      "See a doctor today for an ECG, especially if this is new",
+      "Sit down and rest during an episode",
+      "Take any prescribed blood thinners exactly as directed"
+    ],
+    "home_remedies": [
+      "Keep a record of episodes (time, duration, what you were doing) for your doctor",
+      "Limit alcohol and caffeine",
+      "Aim for regular sleep and stress reduction"
+    ],
+    "avoid": [
+      "Alcohol binges",
+      "Energy drinks, stimulants and decongestants",
+      "Stopping blood thinners without advice"
+    ],
+    "see_doctor_if": [
+      "You notice a new irregular heartbeat",
+      "Episodes become more frequent or longer"
+    ],
+    "emergency_signs": [
+      "Chest pain",
+      "Fainting or near-fainting",
+      "Stroke signs: face drooping, arm weakness, speech difficulty - call emergency services immediately",
+      "Severe breathlessness"
+    ],
+    "specialty": "Cardiology",
+    "severity": "Medium",
+    "icd10": "I48.91"
+  },
+  "Boerhaave Syndrome (Esophageal Rupture)": {
+    "description": "A rare tear through the wall of the food pipe, usually after forceful vomiting, causing severe chest pain. It is a surgical emergency.",
+    "typical_course": "Needs emergency surgery or hospital treatment; the sooner it is treated, the better the outcome.",
+    "urgency": "emergency",
+    "precautions": [
+      "Call your local emergency number now",
+      "Tell the medical team about the vomiting before the pain started"
+    ],
+    "home_remedies": [],
+    "avoid": [
+      "Eating or drinking anything",
+      "Taking painkillers and waiting"
+    ],
+    "see_doctor_if": [],
+    "emergency_signs": [
+      "Severe chest or upper abdominal pain after vomiting",
+      "Difficulty breathing",
+      "Crackling feeling under the skin of the neck or chest"
+    ],
+    "specialty": "Emergency Medicine",
+    "severity": "High",
+    "icd10": "K22.3"
+  },
+  "Bronchiectasis": {
+    "description": "A long-term condition where the airways become widened and scarred, causing a persistent cough with lots of mucus and frequent chest infections.",
+    "typical_course": "Lifelong, but daily airway clearance and quick treatment of infections keep most people well.",
+    "urgency": "soon",
+    "precautions": [
+      "Book a visit with a doctor or lung specialist for a management plan",
+      "Do airway-clearance breathing exercises every day",
+      "Get flu and pneumonia vaccinations"
+    ],
+    "home_remedies": [
+      "Stay well hydrated to keep mucus thin",
+      "Stay physically active as tolerated",
+      "Use steam inhalation before airway clearance"
+    ],
+    "avoid": [
+      "Smoking and secondhand smoke",
+      "Ignoring a change in sputum colour or amount"
+    ],
+    "see_doctor_if": [
+      "Your sputum turns darker or there is more of it",
+      "You have a fever or feel more breathless",
+      "You cough up streaks of blood"
+    ],
+    "emergency_signs": [
+      "Coughing up more than a few spoonfuls of blood",
+      "Severe breathlessness or blue lips"
+    ],
+    "specialty": "Pulmonology",
+    "severity": "Medium",
+    "icd10": "J47"
+  },
+  "Bronchiolitis": {
+    "description": "A common viral chest infection in babies and young children that inflames the small airways, causing cough, wheeze and fast or difficult breathing.",
+    "typical_course": "Usually worst on days 3-5 and improves within 2-3 weeks; the cough can last longer.",
+    "urgency": "soon",
+    "precautions": [
+      "See a doctor if your child is under 3 months, was born early, or has heart or lung problems",
+      "Offer small, frequent feeds or drinks",
+      "Check breathing and wet nappies regularly"
+    ],
+    "home_remedies": [
+      "Use saline drops to clear a blocked nose before feeds",
+      "Keep the child upright when feeding",
+      "Give paracetamol for fever if over 2 months, following the dose for age"
+    ],
+    "avoid": [
+      "Cigarette smoke anywhere near the child",
+      "Cough or cold medicines in young children",
+      "Contact with other babies while unwell"
+    ],
+    "see_doctor_if": [
+      "Feeding less than half the usual amount",
+      "Fewer wet nappies (none for 12 hours)",
+      "Fever of 38°C or higher in a baby under 3 months, or 39°C or higher in a baby 3-6 months",
+      "The child seems to be getting worse"
+    ],
+    "emergency_signs": [
+      "Pauses in breathing or grunting",
+      "Very fast breathing or the skin sucking in between the ribs",
+      "Blue or grey lips or tongue",
+      "Floppy, very drowsy or unresponsive"
+    ],
+    "specialty": "Pediatrics",
+    "severity": "Medium",
+    "icd10": "J21"
+  },
+  "Bronchitis": {
+    "description": "Inflammation of the main airways, usually after a cold, causing a cough that may bring up mucus, chest discomfort and tiredness.",
+    "typical_course": "Usually clears in 1-3 weeks, though the cough can last a little longer. Antibiotics usually aren't needed.",
+    "urgency": "self_care",
+    "precautions": [
+      "Rest and drink plenty of fluids",
+      "Use paracetamol or ibuprofen for aches or fever as directed"
+    ],
+    "home_remedies": [
+      "Drink warm fluids, like tea with honey and lemon (no honey for children under 1)",
+      "Inhale steam or use a humidifier",
+      "Sleep with your head slightly raised to ease coughing at night"
+    ],
+    "avoid": [
+      "Smoking and smoky rooms",
+      "Asking for antibiotics for a viral cough - they won't help"
+    ],
+    "see_doctor_if": [
+      "The cough lasts more than 3 weeks",
+      "You have a high fever or feel very unwell",
+      "You have a long-term heart or lung condition",
+      "You cough up blood-stained mucus"
+    ],
+    "emergency_signs": [
+      "Struggling to breathe or breathless at rest",
+      "Chest pain",
+      "Confusion or blue lips"
+    ],
+    "specialty": "Pulmonology",
+    "severity": "Low",
+    "icd10": "J40"
+  },
+  "COPD Flare-up": {
+    "description": "A worsening of chronic obstructive pulmonary disease, often triggered by an infection, with more breathlessness, cough and sputum than usual.",
+    "typical_course": "Usually improves over 1-2 weeks with treatment; flare-ups should always be reviewed.",
+    "urgency": "urgent",
+    "precautions": [
+      "Follow your COPD action plan and use your inhalers as prescribed",
+      "Start any rescue pack (steroids/antibiotics) if your doctor has given you one",
+      "Contact your doctor today"
+    ],
+    "home_remedies": [
+      "Use pursed-lip breathing: in through the nose, slowly out through pursed lips",
+      "Sit leaning forward with arms resting on a table",
+      "Stay hydrated and pace activities"
+    ],
+    "avoid": [
+      "Smoking - stopping is the single best thing for COPD",
+      "Cold air and smoky or dusty places",
+      "Cough medicines that suppress breathing unless prescribed"
+    ],
+    "see_doctor_if": [
+      "Your symptoms are clearly worse than usual",
+      "Your sputum changes colour",
+      "You've had 2 or more flare-ups in a year"
+    ],
+    "emergency_signs": [
+      "Severe breathlessness or unable to speak",
+      "Confusion or drowsiness",
+      "Blue lips or fingertips",
+      "Chest pain"
+    ],
+    "specialty": "Pulmonology",
+    "severity": "Medium",
+    "icd10": "J44.1"
+  },
+  "Chagas Disease": {
+    "description": "A parasitic infection spread by insects found mainly in Latin America. It can cause fever and swelling early on and, years later, heart or digestive problems.",
+    "typical_course": "Early symptoms fade in weeks; treatment works best when started early, so testing matters even if you feel better.",
+    "urgency": "soon",
+    "precautions": [
+      "See a doctor and mention any travel to or living in Latin America",
+      "Ask for a blood test - effective treatment is available"
+    ],
+    "home_remedies": [
+      "Rest and drink plenty of fluids",
+      "Use paracetamol for fever as directed"
+    ],
+    "avoid": [
+      "Donating blood or organs until tested",
+      "Ignoring it once symptoms fade - it can affect the heart years later"
+    ],
+    "see_doctor_if": [
+      "You lived in or travelled to rural Latin America and have unexplained fever or swelling around one eye"
+    ],
+    "emergency_signs": [
+      "Chest pain, fainting or a very irregular heartbeat",
+      "Severe breathlessness"
+    ],
+    "specialty": "Infectious Disease",
+    "severity": "Medium",
+    "icd10": "B57"
+  },
+  "Chronic Sinusitis": {
+    "description": "Sinus inflammation lasting 12 weeks or more, causing a blocked nose, facial pressure, reduced sense of smell and nasal discharge.",
+    "typical_course": "Long-lasting, but daily saline rinses and steroid nasal sprays help most people.",
+    "urgency": "self_care",
+    "precautions": [
+      "Rinse your nose daily with a saline wash",
+      "Ask a pharmacist or doctor about a steroid nasal spray"
+    ],
+    "home_remedies": [
+      "Inhale steam",
+      "Use a humidifier",
+      "Stay well hydrated",
+      "Sleep with your head slightly raised"
+    ],
+    "avoid": [
+      "Smoke, dust and known allergens",
+      "Long-term use of decongestant sprays"
+    ],
+    "see_doctor_if": [
+      "Symptoms continue despite 2-3 months of treatment",
+      "Only one side is blocked, or you have nosebleeds",
+      "You lose your sense of smell"
+    ],
+    "emergency_signs": [
+      "Swelling around the eyes or vision changes",
+      "Severe headache, stiff neck or confusion"
+    ],
+    "specialty": "ENT (Otolaryngology)",
+    "severity": "Low",
+    "icd10": "J32"
+  },
+  "Cluster Headache": {
+    "description": "Very severe, one-sided headaches around the eye that come in clusters, often with a watery eye and runny nose on the same side.",
+    "typical_course": "Attacks last 15 minutes to 3 hours, often daily for weeks, then stop for months. Specific treatments (e.g. oxygen, triptan injections) work well.",
+    "urgency": "soon",
+    "precautions": [
+      "See a doctor - standard painkillers usually don't work, but specific treatments do",
+      "Keep a headache diary (time, length, triggers)"
+    ],
+    "home_remedies": [
+      "Keep a regular sleep schedule",
+      "Stay in a cool, calm place during an attack"
+    ],
+    "avoid": [
+      "Alcohol during a cluster period - it often triggers attacks",
+      "Daytime naps and irregular sleep",
+      "Strong smells, solvents and smoking"
+    ],
+    "see_doctor_if": [
+      "This is your first severe headache of this kind",
+      "Attacks are getting more frequent"
+    ],
+    "emergency_signs": [
+      "A sudden 'worst ever' headache that peaks within a minute",
+      "Headache with weakness, confusion, trouble speaking or vision loss",
+      "Headache with fever and a stiff neck"
+    ],
+    "specialty": "Neurology",
+    "severity": "Medium",
+    "icd10": "G44.009"
+  },
+  "Croup": {
+    "description": "A viral infection in young children that swells the upper airway, causing a barking cough, hoarse voice and a high-pitched noise when breathing in.",
+    "typical_course": "Usually worst at night for 1-2 nights and better within 3-7 days.",
+    "urgency": "urgent",
+    "precautions": [
+      "See a doctor today - a single dose of steroid medicine helps most children",
+      "Keep your child calm and comforted; crying makes breathing harder",
+      "Sit them upright on your lap"
+    ],
+    "home_remedies": [
+      "Offer plenty of fluids",
+      "Give paracetamol for fever or discomfort, following the dose for age",
+      "Stay with your child at night to watch their breathing"
+    ],
+    "avoid": [
+      "Cough or cold medicines",
+      "Steam from hot water (risk of burns) - it doesn't help",
+      "Upsetting the child, e.g. examining their throat"
+    ],
+    "see_doctor_if": [
+      "The barking cough or noisy breathing continues while calm",
+      "Symptoms last more than 3 days or keep returning"
+    ],
+    "emergency_signs": [
+      "Struggling to breathe or skin sucking in at the neck or ribs",
+      "Drooling or unable to swallow",
+      "Pale, blue or grey skin or lips",
+      "Very drowsy, floppy or agitated"
+    ],
+    "specialty": "Pediatrics",
+    "severity": "Medium",
+    "icd10": "J05.0"
+  },
+  "Ebola Virus Disease": {
+    "description": "A rare, severe viral illness spread through contact with body fluids of infected people, causing fever, weakness, vomiting, diarrhea and bleeding.",
+    "typical_course": "Needs specialist isolation care; early supportive treatment greatly improves survival.",
+    "urgency": "emergency",
+    "precautions": [
+      "Call a hospital or health authority before going in, and mention your travel or contact history",
+      "Isolate yourself from other people right away",
+      "Wear gloves and disinfect surfaces touched by body fluids"
+    ],
+    "home_remedies": [],
+    "avoid": [
+      "Using public transport to get care",
+      "Sharing towels, utensils or anything with body fluids",
+      "Close contact with anyone"
+    ],
+    "see_doctor_if": [],
+    "emergency_signs": [
+      "Any fever within 21 days of travel to an outbreak area or contact with an infected person",
+      "Bleeding, severe vomiting or diarrhea"
+    ],
+    "specialty": "Emergency Medicine",
+    "severity": "High",
+    "icd10": "A98.4"
+  },
+  "Epiglottitis": {
+    "description": "Swelling of the flap that covers the windpipe, which can block breathing. It causes severe sore throat, difficulty swallowing, drooling and a muffled voice.",
+    "typical_course": "Treated in hospital with antibiotics and airway protection; recovery usually takes about a week.",
+    "urgency": "emergency",
+    "precautions": [
+      "Call your local emergency number now",
+      "Stay sitting upright and leaning slightly forward",
+      "Keep calm and still"
+    ],
+    "home_remedies": [],
+    "avoid": [
+      "Lying down",
+      "Looking in the throat or pressing on the tongue",
+      "Eating or drinking"
+    ],
+    "see_doctor_if": [],
+    "emergency_signs": [
+      "Drooling or unable to swallow saliva",
+      "Muffled voice",
+      "Noisy or difficult breathing"
+    ],
+    "specialty": "Emergency Medicine",
+    "severity": "High",
+    "icd10": "J05.1"
+  },
+  "Guillain-Barre Syndrome": {
+    "description": "A rare condition where the immune system attacks the nerves, often after an infection, causing tingling and weakness that starts in the feet and spreads upwards.",
+    "typical_course": "Weakness can worsen over days to weeks; most people recover well over months with hospital treatment.",
+    "urgency": "emergency",
+    "precautions": [
+      "Go to the emergency department today - it can progress quickly",
+      "Tell the doctor about any recent infection or vaccination",
+      "Have someone stay with you"
+    ],
+    "home_remedies": [],
+    "avoid": [
+      "Driving",
+      "Waiting for the weakness to pass"
+    ],
+    "see_doctor_if": [],
+    "emergency_signs": [
+      "Weakness spreading up the legs or into the arms",
+      "Difficulty breathing, swallowing or speaking",
+      "A very fast or irregular heartbeat"
+    ],
+    "specialty": "Emergency Medicine",
+    "severity": "High",
+    "icd10": "G61.0"
+  },
+  "Influenza": {
+    "description": "A contagious viral respiratory illness causing sudden fever, chills, body aches, headache, cough and tiredness, usually more severe than a cold.",
+    "typical_course": "Most people feel better within a week, though tiredness can last 2 weeks. You are contagious for about 5 days after symptoms start.",
+    "urgency": "self_care",
+    "precautions": [
+      "Rest and stay home until at least 24 hours after your fever is gone",
+      "Drink plenty of fluids",
+      "If you are over 65, pregnant, or have a long-term illness, contact a doctor early - antiviral medicine works best within 48 hours"
+    ],
+    "home_remedies": [
+      "Drink warm fluids such as soup or tea with honey and ginger",
+      "Use paracetamol or ibuprofen for fever and aches as directed",
+      "Gargle with warm salt water for a sore throat",
+      "Rest fully"
+    ],
+    "avoid": [
+      "Going to work, school or visiting vulnerable people while feverish",
+      "Aspirin in children and teenagers",
+      "Asking for antibiotics - flu is viral"
+    ],
+    "see_doctor_if": [
+      "You feel worse after 5 days or aren't improving after a week",
+      "You have a long-term condition or weakened immunity",
+      "Fever returns after improving"
+    ],
+    "emergency_signs": [
+      "Difficulty breathing or chest pain",
+      "Confusion or difficulty waking",
+      "Blue lips",
+      "Severe dehydration (no urine for 12 hours)"
+    ],
+    "specialty": "General Medicine",
+    "severity": "Medium",
+    "icd10": "J11.1"
+  },
+  "Inguinal Hernia": {
+    "description": "A bulge in the groin where part of the bowel pushes through a weak spot in the abdominal wall, often worse when coughing, lifting or straining.",
+    "typical_course": "Doesn't go away on its own; often repaired with a routine operation.",
+    "urgency": "soon",
+    "precautions": [
+      "Book a doctor's visit to confirm and discuss repair",
+      "Lie down to let the bulge go back in if it appears"
+    ],
+    "home_remedies": [
+      "Eat high-fibre foods and drink water to avoid straining",
+      "Keep a healthy weight"
+    ],
+    "avoid": [
+      "Heavy lifting and straining",
+      "Pushing hard on the bulge"
+    ],
+    "see_doctor_if": [
+      "The bulge is getting bigger or more painful",
+      "It interferes with daily activities"
+    ],
+    "emergency_signs": [
+      "The bulge becomes hard, very painful, red or can't be pushed back",
+      "Vomiting, or unable to pass stool or gas"
+    ],
+    "specialty": "General Surgery",
+    "severity": "Medium",
+    "icd10": "K40"
+  },
+  "Laryngospasm": {
+    "description": "A sudden, brief spasm of the vocal cords that makes it hard to breathe or speak, often triggered by reflux, irritants or anaesthesia.",
+    "typical_course": "Episodes usually pass within 30-60 seconds; finding and treating the trigger (often reflux) prevents more.",
+    "urgency": "urgent",
+    "precautions": [
+      "Stay calm and breathe slowly in through your nose",
+      "See a doctor soon to look for triggers such as acid reflux"
+    ],
+    "home_remedies": [
+      "Sip water once breathing settles",
+      "Treat reflux: avoid late meals and raise the head of your bed"
+    ],
+    "avoid": [
+      "Smoke and strong fumes",
+      "Eating late at night if reflux is a trigger"
+    ],
+    "see_doctor_if": [
+      "Episodes happen more than once",
+      "You also have heartburn or a sour taste"
+    ],
+    "emergency_signs": [
+      "Breathing doesn't return to normal within a minute",
+      "Lips turn blue or the person passes out"
+    ],
+    "specialty": "ENT (Otolaryngology)",
+    "severity": "High",
+    "icd10": "J38.5"
+  },
+  "Localized Edema (Swelling)": {
+    "description": "Swelling in one part of the body, such as a leg or ankle, from fluid build-up. Causes range from injury or standing too long to blood clots or heart, kidney or liver problems.",
+    "typical_course": "Depends on the cause; simple swelling often settles within days with elevation and movement.",
+    "urgency": "soon",
+    "precautions": [
+      "Book a doctor's visit to find the cause",
+      "Raise the swollen limb above heart level when resting"
+    ],
+    "home_remedies": [
+      "Move around regularly and flex your ankles when sitting",
+      "Reduce salt in your diet",
+      "Wear comfortable, non-tight shoes and clothes"
+    ],
+    "avoid": [
+      "Standing or sitting still for long periods",
+      "Tight socks or bands around the swelling"
+    ],
+    "see_doctor_if": [
+      "Swelling is new, one-sided, or not going down",
+      "You also have weight gain or swelling in both legs"
+    ],
+    "emergency_signs": [
+      "A painful, warm, red, swollen calf (possible blood clot)",
+      "Swelling with chest pain or breathlessness",
+      "Sudden swelling of the face, lips or throat"
+    ],
+    "specialty": "General Medicine",
+    "severity": "Low",
+    "icd10": "R60.0"
+  },
+  "Lupus (SLE)": {
+    "description": "A long-term autoimmune disease where the immune system attacks healthy tissue, causing joint pain, tiredness, skin rashes (often across the cheeks) and fevers.",
+    "typical_course": "Long-term with flares and calmer periods; treatment controls it well for most people.",
+    "urgency": "soon",
+    "precautions": [
+      "See a doctor or rheumatologist for blood tests",
+      "Protect your skin from the sun every day"
+    ],
+    "home_remedies": [
+      "Use high-SPF sunscreen and cover up outdoors",
+      "Pace activities and rest when tired",
+      "Eat a balanced diet and stay gently active"
+    ],
+    "avoid": [
+      "Strong sun exposure",
+      "Smoking",
+      "Stopping prescribed medicines suddenly"
+    ],
+    "see_doctor_if": [
+      "You have joint pain, rashes and tiredness lasting weeks",
+      "You notice swelling in the legs or foamy urine"
+    ],
+    "emergency_signs": [
+      "Chest pain or severe breathlessness",
+      "Seizures, severe confusion or sudden weakness"
+    ],
+    "specialty": "Rheumatology",
+    "severity": "Low",
+    "icd10": "M32"
+  },
+  "Middle Ear Infection (Otitis Media)": {
+    "description": "An infection behind the eardrum, common in children, causing ear pain, fever and sometimes reduced hearing.",
+    "typical_course": "Most get better on their own within 3 days; hearing may be muffled for a few weeks.",
+    "urgency": "self_care",
+    "precautions": [
+      "Use paracetamol or ibuprofen for pain as directed",
+      "Rest and drink fluids"
+    ],
+    "home_remedies": [
+      "Place a warm (not hot) cloth over the ear",
+      "Sleep with the head slightly raised"
+    ],
+    "avoid": [
+      "Putting cotton buds, oils or drops in the ear unless a doctor advises",
+      "Getting water in the ear if it is discharging",
+      "Smoke exposure, especially for children"
+    ],
+    "see_doctor_if": [
+      "Symptoms last more than 3 days",
+      "There is fluid or pus coming from the ear",
+      "The child is under 6 months, or has a high fever"
+    ],
+    "emergency_signs": [
+      "Swelling or redness behind the ear",
+      "Stiff neck, severe headache or confusion",
+      "Weakness of the face"
+    ],
+    "specialty": "ENT (Otolaryngology)",
+    "severity": "Low",
+    "icd10": "H66.90"
+  },
+  "Myasthenia Gravis": {
+    "description": "An autoimmune condition causing muscle weakness that worsens with use and improves with rest, often with drooping eyelids, double vision and trouble swallowing.",
+    "typical_course": "Long-term, but most people control it well with medication.",
+    "urgency": "soon",
+    "precautions": [
+      "See a doctor or neurologist for diagnosis",
+      "Tell every doctor or pharmacist you have it - some medicines make it worse"
+    ],
+    "home_remedies": [
+      "Plan activities for times of day when you have more energy",
+      "Rest between tasks",
+      "Eat soft foods and take smaller bites if chewing is tiring"
+    ],
+    "avoid": [
+      "Starting new medicines (including some antibiotics) without checking",
+      "Overexertion and very hot environments"
+    ],
+    "see_doctor_if": [
+      "Weakness is getting worse",
+      "You have trouble chewing or speaking"
+    ],
+    "emergency_signs": [
+      "Difficulty breathing",
+      "Difficulty swallowing or choking",
+      "Sudden severe weakness"
+    ],
+    "specialty": "Neurology",
+    "severity": "Medium",
+    "icd10": "G70.0"
+  },
+  "Myocarditis": {
+    "description": "Inflammation of the heart muscle, usually after a viral infection, causing chest pain, breathlessness, palpitations and tiredness.",
+    "typical_course": "Many people recover fully within weeks to months, but it needs hospital assessment to rule out heart damage.",
+    "urgency": "emergency",
+    "precautions": [
+      "Go to the emergency department today",
+      "Rest and avoid any exertion until you have been assessed"
+    ],
+    "home_remedies": [],
+    "avoid": [
+      "Exercise or sport until a doctor clears you (often 3-6 months)",
+      "Alcohol"
+    ],
+    "see_doctor_if": [],
+    "emergency_signs": [
+      "Chest pain",
+      "Fainting or a racing, irregular heartbeat",
+      "Severe breathlessness or swelling of the legs"
+    ],
+    "specialty": "Emergency Medicine",
+    "severity": "High",
+    "icd10": "I51.4"
+  },
+  "Panic Attack": {
+    "description": "A sudden episode of intense fear with physical symptoms such as a racing heart, chest tightness, breathlessness, sweating, trembling and a sense of doom. It is frightening but not dangerous in itself.",
+    "typical_course": "Attacks peak within about 10 minutes and usually pass within 20-30 minutes. Talking therapy (CBT) is very effective for repeated attacks.",
+    "urgency": "self_care",
+    "precautions": [
+      "If this is your first episode, or you have chest pain, get checked once to rule out heart problems",
+      "Remind yourself the attack will pass - it cannot harm you",
+      "Talk to a doctor if attacks keep happening"
+    ],
+    "home_remedies": [
+      "Slow your breathing: in for 4 seconds, hold for 4, out for 6",
+      "Ground yourself: name 5 things you see, 4 you hear, 3 you can touch",
+      "Exercise regularly and keep a steady sleep routine",
+      "Practise relaxation or mindfulness for 10 minutes a day"
+    ],
+    "avoid": [
+      "Caffeine, alcohol, nicotine and recreational drugs",
+      "Avoiding places out of fear - it can make attacks more frequent",
+      "Breathing into a paper bag"
+    ],
+    "see_doctor_if": [
+      "Attacks keep happening or you worry about the next one",
+      "You avoid places or activities because of them",
+      "You feel low or anxious most days"
+    ],
+    "emergency_signs": [
+      "Chest pain that spreads to the arm, jaw or back, or doesn't ease within 15 minutes",
+      "Fainting",
+      "Thoughts of harming yourself - contact emergency services or a crisis line now"
+    ],
+    "specialty": "Psychiatry / Mental Health",
+    "severity": "Low",
+    "icd10": "F41"
+  },
+  "Pericarditis": {
+    "description": "Inflammation of the sac around the heart, causing sharp chest pain that is often worse when lying down or breathing in, and better when leaning forward.",
+    "typical_course": "Usually improves within 1-3 weeks with anti-inflammatory treatment; it can come back.",
+    "urgency": "urgent",
+    "precautions": [
+      "See a doctor today for an ECG and examination",
+      "Rest and avoid strenuous activity"
+    ],
+    "home_remedies": [
+      "Sit up and lean forward to ease the pain",
+      "Rest until cleared by a doctor"
+    ],
+    "avoid": [
+      "Exercise and sport until a doctor says it is safe",
+      "Ignoring chest pain that changes or worsens"
+    ],
+    "see_doctor_if": [
+      "Chest pain returns after treatment"
+    ],
+    "emergency_signs": [
+      "Severe breathlessness or fainting",
+      "Chest pain that is crushing or spreads to the arm or jaw",
+      "Swelling of the legs or belly with breathlessness"
+    ],
+    "specialty": "Cardiology",
+    "severity": "Medium",
+    "icd10": "I30"
+  },
+  "Pneumonia": {
+    "description": "An infection that inflames the air sacs in the lungs, causing cough with phlegm, fever, chills, chest pain and difficulty breathing.",
+    "typical_course": "With treatment most people feel better in 1-3 weeks; tiredness and cough can last 4-6 weeks.",
+    "urgency": "urgent",
+    "precautions": [
+      "See a doctor today - it often needs antibiotics",
+      "Finish the full course of any antibiotics, even if you feel better",
+      "Rest and drink plenty of fluids"
+    ],
+    "home_remedies": [
+      "Use paracetamol for fever and pain as directed",
+      "Use a humidifier or inhale steam",
+      "Hold a pillow to your chest when coughing"
+    ],
+    "avoid": [
+      "Smoking",
+      "Cough suppressants unless advised - coughing clears the lungs",
+      "Returning to heavy activity too quickly"
+    ],
+    "see_doctor_if": [
+      "You aren't improving after 2-3 days of antibiotics",
+      "Symptoms return after finishing treatment"
+    ],
+    "emergency_signs": [
+      "Difficulty breathing or breathless at rest",
+      "Confusion or drowsiness",
+      "Blue lips",
+      "Chest pain that is severe"
+    ],
+    "specialty": "Pulmonology",
+    "severity": "Medium",
+    "icd10": "J18"
+  },
+  "Possible Heart Attack (NSTEMI / STEMI)": {
+    "description": "A blockage of blood flow to the heart muscle, often causing chest pain or pressure that may spread to the arm, jaw or back, with sweating, nausea or breathlessness.",
+    "typical_course": "Every minute counts: fast hospital treatment to reopen the artery saves heart muscle and lives.",
+    "urgency": "emergency",
+    "precautions": [
+      "Call your local emergency number now - do not drive yourself",
+      "Sit down, rest and loosen tight clothing",
+      "If you are not allergic and the dispatcher or a doctor agrees, chew one adult aspirin (300 mg)",
+      "Unlock the door and keep your phone with you"
+    ],
+    "home_remedies": [],
+    "avoid": [
+      "Waiting to see if it passes",
+      "Driving yourself to hospital",
+      "Physical exertion"
+    ],
+    "see_doctor_if": [],
+    "emergency_signs": [
+      "Chest pain, pressure or tightness lasting more than a few minutes",
+      "Pain spreading to the arm, jaw, neck or back",
+      "Sweating, nausea, breathlessness or feeling faint"
+    ],
+    "specialty": "Emergency Medicine",
+    "severity": "High",
+    "icd10": "I21"
+  },
+  "Possible Lung Tumor (Pulmonary Neoplasm)": {
+    "description": "An abnormal growth in the lung. Symptoms can include a persistent cough, coughing up blood, chest pain, breathlessness and weight loss. Many other conditions cause these symptoms, so tests are needed.",
+    "typical_course": "Only tests can tell. Many lumps turn out to be harmless; when they are cancer, finding them early gives the best chance of successful treatment.",
+    "urgency": "soon",
+    "precautions": [
+      "Book a doctor's appointment within the next week for a chest X-ray or scan",
+      "Write down your symptoms and how long you've had them",
+      "If you smoke, ask about support to stop"
+    ],
+    "home_remedies": [],
+    "avoid": [
+      "Delaying the appointment",
+      "Smoking and secondhand smoke"
+    ],
+    "see_doctor_if": [
+      "A cough lasts more than 3 weeks",
+      "You cough up blood",
+      "You lose weight without trying"
+    ],
+    "emergency_signs": [
+      "Coughing up a large amount of blood",
+      "Sudden severe breathlessness or chest pain"
+    ],
+    "specialty": "Pulmonology",
+    "severity": "Medium",
+    "icd10": "C34"
+  },
+  "Possible Pancreatic Tumor (Pancreatic Neoplasm)": {
+    "description": "An abnormal growth in the pancreas. Symptoms can include upper abdominal or back pain, loss of appetite, weight loss, yellow skin, pale stools and dark urine. Other conditions can cause these, so tests are needed.",
+    "typical_course": "Only tests can tell; prompt investigation matters.",
+    "urgency": "soon",
+    "precautions": [
+      "Book a doctor's appointment within the next week for blood tests and a scan",
+      "Keep a record of your weight and symptoms"
+    ],
+    "home_remedies": [],
+    "avoid": [
+      "Delaying the appointment",
+      "Alcohol"
+    ],
+    "see_doctor_if": [
+      "You lose weight without trying",
+      "You have ongoing upper tummy or back pain",
+      "You notice new diabetes, oily stools or itching"
+    ],
+    "emergency_signs": [
+      "Yellowing of the skin or eyes with fever or confusion",
+      "Severe abdominal pain or vomiting blood"
+    ],
+    "specialty": "Gastroenterology",
+    "severity": "Medium",
+    "icd10": "C25"
+  },
+  "Pulmonary Embolism": {
+    "description": "A blood clot that blocks an artery in the lungs, causing sudden breathlessness, sharp chest pain worse on breathing in, a fast heartbeat and sometimes coughing blood.",
+    "typical_course": "Treated with blood-thinning medicine in hospital; most people recover well when it is treated quickly.",
+    "urgency": "emergency",
+    "precautions": [
+      "Call your local emergency number now",
+      "Sit upright and stay as still and calm as possible",
+      "Mention recent surgery, long travel, bed rest, pregnancy or hormone use"
+    ],
+    "home_remedies": [],
+    "avoid": [
+      "Waiting to see if it passes",
+      "Massaging a painful, swollen leg"
+    ],
+    "see_doctor_if": [],
+    "emergency_signs": [
+      "Sudden breathlessness",
+      "Sharp chest pain, worse when breathing in",
+      "Coughing up blood, fainting or a racing heart"
+    ],
+    "specialty": "Emergency Medicine",
+    "severity": "High",
+    "icd10": "I26"
+  },
+  "Sarcoidosis": {
+    "description": "A condition where small clusters of inflammatory cells form in organs, most often the lungs and lymph nodes, causing cough, breathlessness, tiredness and skin or eye changes.",
+    "typical_course": "Often settles on its own within 2-3 years; some people need treatment to protect the lungs or eyes.",
+    "urgency": "soon",
+    "precautions": [
+      "See a doctor for a chest X-ray and blood tests",
+      "Have your eyes checked, even without symptoms"
+    ],
+    "home_remedies": [
+      "Stay active and rest when tired",
+      "Eat a balanced diet"
+    ],
+    "avoid": [
+      "Smoking and dusty environments",
+      "Taking calcium or vitamin D supplements without advice"
+    ],
+    "see_doctor_if": [
+      "Breathlessness is getting worse",
+      "You have painful red eyes or blurred vision",
+      "You have a dry cough lasting weeks"
+    ],
+    "emergency_signs": [
+      "Severe breathlessness",
+      "Fainting or a very irregular heartbeat",
+      "Sudden loss of vision"
+    ],
+    "specialty": "Pulmonology",
+    "severity": "Low",
+    "icd10": "D86"
+  },
+  "Scombroid Food Poisoning": {
+    "description": "A reaction to spoiled fish (often tuna or mackerel) that contains high levels of histamine, causing flushing, headache, itching, rash, palpitations and stomach upset within an hour of eating.",
+    "typical_course": "Usually settles within a few hours, faster with antihistamines.",
+    "urgency": "urgent",
+    "precautions": [
+      "Get medical advice today - antihistamines usually work quickly",
+      "Stop eating the fish and keep the leftovers if possible"
+    ],
+    "home_remedies": [
+      "Rest and drink plenty of water",
+      "Use a cool compress for flushing or itching"
+    ],
+    "avoid": [
+      "Alcohol until you feel better",
+      "Fish that tastes peppery, metallic or sharp"
+    ],
+    "see_doctor_if": [
+      "Symptoms haven't improved within a few hours",
+      "You have asthma or heart disease"
+    ],
+    "emergency_signs": [
+      "Difficulty breathing or wheezing",
+      "Swelling of the lips, tongue or throat",
+      "Fainting or a very fast heartbeat"
+    ],
+    "specialty": "Emergency Medicine",
+    "severity": "Medium",
+    "icd10": "T61.1"
+  },
+  "Spontaneous Pneumothorax (Collapsed Lung)": {
+    "description": "Air leaks into the space around a lung and makes it collapse, causing sudden sharp chest pain on one side and breathlessness. It is more common in tall, thin young people and smokers.",
+    "typical_course": "Small ones can heal on their own; larger ones need the air removed in hospital. It can recur, especially in smokers.",
+    "urgency": "emergency",
+    "precautions": [
+      "Go to the emergency department now",
+      "Sit upright and keep as still as you can"
+    ],
+    "home_remedies": [],
+    "avoid": [
+      "Flying or scuba diving until a doctor clears you",
+      "Smoking - it greatly increases the chance of it happening again",
+      "Strenuous exercise until cleared"
+    ],
+    "see_doctor_if": [],
+    "emergency_signs": [
+      "Sudden sharp chest pain on one side",
+      "Increasing breathlessness",
+      "Blue lips or a racing heart"
+    ],
+    "specialty": "Emergency Medicine",
+    "severity": "High",
+    "icd10": "J93"
+  },
+  "Spontaneous Rib Fracture": {
+    "description": "A rib fracture without major injury, often from severe coughing or weakened bones (osteoporosis), causing sharp chest pain that worsens with breathing, coughing or movement.",
+    "typical_course": "Usually heals on its own in about 6 weeks.",
+    "urgency": "soon",
+    "precautions": [
+      "See a doctor to confirm it and check bone health",
+      "Take regular pain relief as directed so you can breathe deeply",
+      "Take 10 slow, deep breaths every hour to prevent chest infection"
+    ],
+    "home_remedies": [
+      "Apply an ice pack wrapped in a cloth for 20 minutes at a time",
+      "Hold a pillow against your chest when coughing",
+      "Sleep propped up if lying flat hurts"
+    ],
+    "avoid": [
+      "Strapping or binding the chest",
+      "Heavy lifting and contact sports",
+      "Holding back coughs - support the chest instead"
+    ],
+    "see_doctor_if": [
+      "Pain is not improving after 1-2 weeks",
+      "You develop a fever or cough up coloured mucus"
+    ],
+    "emergency_signs": [
+      "Increasing breathlessness",
+      "Coughing up blood",
+      "Severe pain in the belly or shoulder"
+    ],
+    "specialty": "Orthopedics",
+    "severity": "Medium",
+    "icd10": "S22.9"
+  },
+  "Stable Angina": {
+    "description": "Chest pain or pressure caused by reduced blood flow to the heart, which comes on with exertion or stress and eases with rest.",
+    "typical_course": "Long-term, but well controlled with medication and lifestyle changes.",
+    "urgency": "soon",
+    "precautions": [
+      "Book a doctor or cardiologist appointment for tests",
+      "Stop and rest as soon as pain starts",
+      "Use your nitroglycerin spray or tablet as prescribed"
+    ],
+    "home_remedies": [
+      "Take regular moderate exercise as your doctor advises",
+      "Eat a heart-healthy diet low in salt and saturated fat",
+      "Manage stress with relaxation techniques"
+    ],
+    "avoid": [
+      "Smoking",
+      "Heavy meals before exertion",
+      "Exercising in very cold weather"
+    ],
+    "see_doctor_if": [
+      "Pain happens more often or with less effort",
+      "You need your spray more often"
+    ],
+    "emergency_signs": [
+      "Chest pain at rest, or lasting more than 10 minutes",
+      "Pain not relieved by 2 doses of nitroglycerin",
+      "Pain with sweating, nausea or breathlessness - call emergency services"
+    ],
+    "specialty": "Cardiology",
+    "severity": "Medium",
+    "icd10": "I20.9"
+  },
+  "Supraventricular Tachycardia (PSVT)": {
+    "description": "Episodes of a very fast, regular heartbeat that start and stop suddenly, causing palpitations, dizziness, breathlessness or chest discomfort.",
+    "typical_course": "Episodes last minutes to hours. It is usually not dangerous and can often be cured with a minor procedure.",
+    "urgency": "soon",
+    "precautions": [
+      "Book a doctor's visit for an ECG - record your pulse during episodes if you can",
+      "Sit or lie down until an episode passes"
+    ],
+    "home_remedies": [
+      "Try the Valsalva manoeuvre if a doctor has shown you how (strain as if blowing into a syringe for 15 seconds)",
+      "Splash cold water on your face",
+      "Stay well hydrated and rested"
+    ],
+    "avoid": [
+      "Caffeine, energy drinks and alcohol",
+      "Stimulants and decongestants"
+    ],
+    "see_doctor_if": [
+      "Episodes are frequent or last longer than usual"
+    ],
+    "emergency_signs": [
+      "An episode lasting more than 20-30 minutes",
+      "Chest pain, fainting or severe breathlessness"
+    ],
+    "specialty": "Cardiology",
+    "severity": "Medium",
+    "icd10": "I47.1"
+  },
+  "Tuberculosis": {
+    "description": "A bacterial infection that mainly affects the lungs, causing a cough lasting over 3 weeks, sometimes with blood, along with fever, night sweats and weight loss.",
+    "typical_course": "Curable with a full course of antibiotics, usually 6 months. You stop being infectious after about 2 weeks of treatment.",
+    "urgency": "soon",
+    "precautions": [
+      "See a doctor within a few days for a chest X-ray and sputum test (free in many public clinics)",
+      "Cover your mouth when coughing and wear a mask around others",
+      "If diagnosed, take every dose for the full course"
+    ],
+    "home_remedies": [
+      "Eat nutritious, high-protein meals",
+      "Keep rooms well ventilated",
+      "Rest well"
+    ],
+    "avoid": [
+      "Stopping treatment early, even if you feel better",
+      "Close contact with babies or people with weak immunity until treated",
+      "Alcohol during treatment"
+    ],
+    "see_doctor_if": [
+      "A cough lasts more than 3 weeks",
+      "You have night sweats or weight loss",
+      "Someone you live with has TB"
+    ],
+    "emergency_signs": [
+      "Coughing up a lot of blood",
+      "Severe breathlessness"
+    ],
+    "specialty": "Pulmonology / Infectious Disease",
+    "severity": "Medium",
+    "icd10": "A15"
+  },
+  "Unstable Angina": {
+    "description": "Chest pain from reduced blood flow to the heart that is new, worsening, or happens at rest. It can be a warning sign of an imminent heart attack.",
+    "typical_course": "Needs urgent hospital treatment to prevent a heart attack.",
+    "urgency": "emergency",
+    "precautions": [
+      "Call your local emergency number now",
+      "Stop all activity and sit down",
+      "Take your prescribed nitroglycerin if you have it"
+    ],
+    "home_remedies": [],
+    "avoid": [
+      "Driving yourself to hospital",
+      "Waiting to see if it settles"
+    ],
+    "see_doctor_if": [],
+    "emergency_signs": [
+      "Chest pain at rest or getting worse",
+      "Pain with sweating, nausea or breathlessness",
+      "Pain spreading to the arm, jaw or back"
+    ],
+    "specialty": "Emergency Medicine",
+    "severity": "High",
+    "icd10": "I20.0"
+  },
+  "Upper Respiratory Infection (Common Cold)": {
+    "description": "A viral infection of the nose and throat causing a runny or blocked nose, sneezing, sore throat, mild cough and sometimes a low fever.",
+    "typical_course": "Usually clears in 7-10 days; a cough can linger for up to 3 weeks.",
+    "urgency": "self_care",
+    "precautions": [
+      "Rest and drink plenty of fluids",
+      "Wash your hands often and cover coughs and sneezes",
+      "Use paracetamol or ibuprofen for fever or aches as directed"
+    ],
+    "home_remedies": [
+      "Drink warm fluids such as soup or tea with honey and ginger",
+      "Gargle with warm salt water for a sore throat",
+      "Inhale steam to ease congestion",
+      "Get plenty of sleep"
+    ],
+    "avoid": [
+      "Antibiotics - colds are viral",
+      "Smoking",
+      "Giving cough and cold medicines to children under 6"
+    ],
+    "see_doctor_if": [
+      "Symptoms last more than 10 days, or worsen after improving",
+      "You have a fever above 39°C",
+      "Ear pain or facial pain develops"
+    ],
+    "emergency_signs": [
+      "Difficulty breathing or chest pain",
+      "Confusion or severe drowsiness",
+      "Signs of dehydration (no urine for 12 hours)"
+    ],
+    "specialty": "General Medicine",
+    "severity": "Low",
+    "icd10": "J06.9"
+  },
+  "Viral Pharyngitis (Sore Throat)": {
+    "description": "A viral infection of the throat causing pain, scratchiness and discomfort when swallowing, often with a cold.",
+    "typical_course": "Usually improves within a week without antibiotics.",
+    "urgency": "self_care",
+    "precautions": [
+      "Use paracetamol or ibuprofen for pain as directed",
+      "Drink plenty of cool or warm fluids"
+    ],
+    "home_remedies": [
+      "Gargle with warm salt water several times a day",
+      "Drink warm tea with honey",
+      "Suck on lozenges, ice chips or ice lollies",
+      "Rest your voice"
+    ],
+    "avoid": [
+      "Smoking and smoky rooms",
+      "Very hot, spicy or acidic foods",
+      "Asking for antibiotics for a viral sore throat"
+    ],
+    "see_doctor_if": [
+      "It lasts more than a week",
+      "You have a high fever, a rash, or white patches on the tonsils with no cough",
+      "You keep getting sore throats"
+    ],
+    "emergency_signs": [
+      "Difficulty breathing",
+      "Drooling or unable to swallow saliva",
+      "Unable to open your mouth fully, or a muffled voice"
+    ],
+    "specialty": "ENT (Otolaryngology)",
+    "severity": "Low",
+    "icd10": "J02.9"
+  },
+  "Whooping Cough (Pertussis)": {
+    "description": "A highly contagious bacterial infection causing intense coughing fits followed by a 'whoop' sound when breathing in, and sometimes vomiting after coughing. It is dangerous for babies.",
+    "typical_course": "The cough can last up to 3 months; antibiotics in the first 3 weeks reduce spread.",
+    "urgency": "soon",
+    "precautions": [
+      "See a doctor within a day or two - early antibiotics reduce spread",
+      "Stay away from babies and pregnant women until 48 hours after starting antibiotics",
+      "Check that everyone at home is vaccinated"
+    ],
+    "home_remedies": [
+      "Rest and drink plenty of fluids",
+      "Eat small, frequent meals to reduce vomiting after coughing",
+      "Use a humidifier"
+    ],
+    "avoid": [
+      "Smoke and other irritants",
+      "School or work until 48 hours after starting antibiotics"
+    ],
+    "see_doctor_if": [
+      "Coughing fits are severe or you vomit after coughing",
+      "You have been in contact with someone who has whooping cough"
+    ],
+    "emergency_signs": [
+      "A baby has pauses in breathing or turns blue",
+      "Struggling to breathe after coughing fits",
+      "Seizures"
+    ],
+    "specialty": "Pulmonology / Infectious Disease",
+    "severity": "Medium",
+    "icd10": "A37"
+  },
+  "Dengue Fever": {
+    "description": "A virus spread by Aedes mosquitoes (which bite mostly in the daytime). It causes sudden high fever, severe headache, pain behind the eyes, and intense muscle and joint pain ('breakbone fever'), sometimes with a rash.",
+    "typical_course": "Fever usually lasts 2-7 days. The riskiest time is when the fever goes DOWN (days 3-7): a small number of people then develop severe dengue with bleeding or shock, so keep watching for warning signs even if you feel better.",
+    "urgency": "urgent",
+    "precautions": [
+      "See a doctor today for a blood test (NS1 antigen / dengue antibodies and a platelet count)",
+      "For fever and pain take paracetamol (acetaminophen) only, at the dose on the label",
+      "Drink plenty of fluids - water, oral rehydration solution (ORS), coconut water, soups",
+      "Sleep under a mosquito net or use repellent so mosquitoes don't spread it to others"
+    ],
+    "home_remedies": [
+      "Rest as much as possible",
+      "Sip fluids frequently, even if you are not thirsty",
+      "Cool, damp cloths on the forehead can ease fever"
+    ],
+    "avoid": [
+      "Ibuprofen, aspirin, diclofenac and other NSAID painkillers - they increase the risk of bleeding in dengue",
+      "Injections into muscle unless a doctor gives them",
+      "Herbal or unproven 'platelet boosting' remedies instead of medical follow-up"
+    ],
+    "see_doctor_if": [
+      "You have a fever with headache, eye pain or body aches in an area where dengue occurs",
+      "Your doctor asks for repeat platelet tests - go to every one"
+    ],
+    "emergency_signs": [
+      "Severe stomach pain or persistent vomiting",
+      "Bleeding gums or nose, blood in vomit or stool, or new bruising",
+      "Very tired, restless or confused",
+      "Cold, clammy skin or fainting",
+      "Fast or difficult breathing",
+      "Passing very little urine"
+    ],
+    "specialty": "Infectious Disease",
+    "severity": "High",
+    "icd10": "A90"
+  },
+  "Malaria": {
+    "description": "A parasite infection spread by Anopheles mosquitoes (which bite mostly at night). It causes fever with shaking chills and heavy sweating, headache, body aches and tiredness. Some types can become life-threatening within a day or two.",
+    "typical_course": "With prompt testing and the right medicine most people recover fully within 1-2 weeks. Untreated falciparum malaria can quickly affect the brain, kidneys and blood.",
+    "urgency": "urgent",
+    "precautions": [
+      "Get tested TODAY (rapid malaria test or blood smear) - do not wait to see if the fever settles",
+      "Take the full course of antimalarial medicine exactly as prescribed, even if you feel better",
+      "Paracetamol can be used for fever while you arrange testing",
+      "Use bed nets and repellent to prevent further bites"
+    ],
+    "home_remedies": [
+      "Rest and drink plenty of fluids",
+      "Cool cloths and light clothing during fever spikes"
+    ],
+    "avoid": [
+      "Treating yourself with leftover or shop-bought antimalarials without a test",
+      "Stopping the medicine early",
+      "Relying on herbal remedies instead of tested treatment"
+    ],
+    "see_doctor_if": [
+      "Any fever in, or within a few months of visiting, an area with malaria",
+      "Fever comes back after treatment"
+    ],
+    "emergency_signs": [
+      "Confusion, extreme sleepiness or seizures",
+      "Difficulty breathing",
+      "Yellow skin or eyes, or dark/cola-coloured urine",
+      "Unable to drink or keep medicine down because of vomiting",
+      "Very little urine",
+      "Severe weakness or unable to sit or stand"
+    ],
+    "specialty": "Infectious Disease",
+    "severity": "High",
+    "icd10": "B54"
+  },
+  "Typhoid Fever": {
+    "description": "A bacterial infection (Salmonella Typhi) spread through food or water contaminated with sewage. It causes a fever that climbs over several days, headache, weakness, stomach pain and constipation or diarrhoea.",
+    "typical_course": "With the right antibiotics most people improve within 3-5 days. Without treatment it can last weeks and cause serious complications such as bleeding or a hole in the gut.",
+    "urgency": "urgent",
+    "precautions": [
+      "See a doctor within a day for blood tests (blood culture; the Widal test alone is unreliable)",
+      "If antibiotics are prescribed, take the full course exactly as directed",
+      "Wash hands with soap after using the toilet and before preparing food",
+      "Don't cook for others until a doctor says you are no longer infectious"
+    ],
+    "home_remedies": [
+      "Drink plenty of safe fluids - boiled/bottled water, ORS, soups",
+      "Eat small, soft, easy-to-digest meals (rice, porridge, bananas, curd/yogurt)",
+      "Rest until the fever has fully gone"
+    ],
+    "avoid": [
+      "Taking leftover or shop-bought antibiotics without a prescription (drives resistance)",
+      "Untreated water, raw salads and street food",
+      "Anti-diarrhoea medicines unless a doctor advises them"
+    ],
+    "see_doctor_if": [
+      "Fever lasting more than 3 days, especially with stomach pain or after unsafe food or water",
+      "Fever has not improved 3 days after starting antibiotics"
+    ],
+    "emergency_signs": [
+      "Sudden severe stomach pain or a hard, swollen belly",
+      "Blood in stool or black stools, or vomiting blood",
+      "Confusion or extreme drowsiness",
+      "Persistent vomiting - can't keep fluids down"
+    ],
+    "specialty": "Infectious Disease",
+    "severity": "High",
+    "icd10": "A01.0"
+  },
+  "Chikungunya": {
+    "description": "A virus spread by the same daytime-biting Aedes mosquitoes as dengue. It causes sudden fever and severe, often disabling joint pain (especially hands, wrists and ankles), sometimes with swelling and a rash.",
+    "typical_course": "Fever settles within about a week, but joint pain can last weeks to months. It is rarely life-threatening; newborns, older adults and people with chronic illness are at higher risk.",
+    "urgency": "soon",
+    "precautions": [
+      "See a doctor within 1-2 days - a blood test is needed to rule out dengue, which needs different care",
+      "Use paracetamol for fever and pain until dengue has been ruled out",
+      "Avoid mosquito bites so it is not spread to others"
+    ],
+    "home_remedies": [
+      "Rest the painful joints",
+      "Cold compresses on swollen joints",
+      "Gentle movement and stretching once the fever has gone",
+      "Drink plenty of fluids"
+    ],
+    "avoid": [
+      "Ibuprofen/aspirin until a doctor has ruled out dengue",
+      "Strenuous exercise while joints are inflamed"
+    ],
+    "see_doctor_if": [
+      "Joint pain lasts more than 3 months",
+      "You are pregnant, over 65, or have a chronic illness"
+    ],
+    "emergency_signs": [
+      "Any dengue warning signs: severe stomach pain, bleeding, persistent vomiting",
+      "Confusion or seizures",
+      "Severe headache with stiff neck"
+    ],
+    "specialty": "Infectious Disease",
+    "severity": "Medium",
+    "icd10": "A92.0"
+  },
+  "Migraine": {
+    "description": "A common brain condition causing attacks of moderate-to-severe, usually throbbing headache, often on one side, with nausea and sensitivity to light and sound. Some people see an 'aura' (flashing lights or zigzag lines) beforehand.",
+    "typical_course": "Attacks last 4-72 hours and recur. Treatment works best taken early in an attack; preventive treatment helps people with frequent migraines.",
+    "urgency": "self_care",
+    "precautions": [
+      "Take a pain reliever (paracetamol, ibuprofen or aspirin - if safe for you) as soon as the attack starts",
+      "Rest in a dark, quiet room",
+      "Keep a headache diary to identify triggers (sleep, meals, stress, certain foods)"
+    ],
+    "home_remedies": [
+      "Cold pack on the forehead or neck",
+      "Sip water - dehydration is a common trigger",
+      "Regular sleep and meals",
+      "A small amount of caffeine early in an attack helps some people"
+    ],
+    "avoid": [
+      "Painkillers on more than 10-15 days a month (can cause 'medication-overuse' headaches)",
+      "Skipping meals and irregular sleep",
+      "Known personal triggers"
+    ],
+    "see_doctor_if": [
+      "Headaches happen more than 4 days a month or stop you working",
+      "Painkillers no longer help",
+      "Your headache pattern changes, or you are over 50 with new headaches"
+    ],
+    "emergency_signs": [
+      "Sudden 'thunderclap' headache - the worst ever, peaking within a minute",
+      "Headache with fever and stiff neck, or a new rash",
+      "Weakness, numbness, slurred speech or drooping face",
+      "Headache after a head injury",
+      "Confusion, seizure, or loss of vision"
+    ],
+    "specialty": "Neurology",
+    "severity": "Medium",
+    "icd10": "G43"
+  },
+  "Tension-Type Headache": {
+    "description": "The most common headache: a dull, pressing or tight-band feeling around the forehead or back of the head, often with tight neck and shoulder muscles. Usually linked to stress, poor sleep, posture or long screen time.",
+    "typical_course": "Lasts from 30 minutes to a few days and goes away with rest and simple pain relief.",
+    "urgency": "self_care",
+    "precautions": [
+      "Take paracetamol or ibuprofen if needed, following the label",
+      "Take regular breaks from screens and check your posture",
+      "Aim for regular sleep and meals"
+    ],
+    "home_remedies": [
+      "Warm compress or shower on the neck and shoulders",
+      "Gentle neck stretches and massage",
+      "Drink water",
+      "Relaxation, breathing exercises or a short walk"
+    ],
+    "avoid": [
+      "Using painkillers more than 2-3 days a week",
+      "Long hours hunched over a phone or laptop",
+      "Too much caffeine"
+    ],
+    "see_doctor_if": [
+      "Headaches happen most days or keep getting worse",
+      "Simple painkillers don't help",
+      "Headaches wake you from sleep"
+    ],
+    "emergency_signs": [
+      "Sudden, extremely severe headache",
+      "Headache with fever, stiff neck or confusion",
+      "Weakness, numbness, vision loss or trouble speaking",
+      "Headache after a head injury"
+    ],
+    "specialty": "General Medicine",
+    "severity": "Low",
+    "icd10": "G44.2"
+  },
+  "Urinary Tract Infection (UTI)": {
+    "description": "A bacterial infection of the bladder (cystitis) or urethra. It causes burning when urinating, needing to go often and urgently, cloudy or smelly urine and lower tummy discomfort. Much more common in women.",
+    "typical_course": "Usually clears within a few days of antibiotics. Mild bladder infections in women sometimes settle on their own within a week, but kidney infections need prompt treatment.",
+    "urgency": "soon",
+    "precautions": [
+      "See a doctor within 1-2 days - a simple urine test confirms it and antibiotics are often needed",
+      "Drink plenty of water to flush the bladder",
+      "Paracetamol or ibuprofen can ease discomfort"
+    ],
+    "home_remedies": [
+      "Drink water regularly through the day",
+      "A warm hot-water bottle on the lower tummy",
+      "Urinate as soon as you feel the need and after sex",
+      "Wipe front to back"
+    ],
+    "avoid": [
+      "Holding in urine",
+      "Alcohol, caffeine and very sugary drinks while symptomatic",
+      "Scented soaps or douches in the genital area"
+    ],
+    "see_doctor_if": [
+      "You are male, pregnant, or the symptoms are in a child",
+      "Symptoms don't improve in 2 days or keep coming back",
+      "You see blood in your urine"
+    ],
+    "emergency_signs": [
+      "High fever with shivering",
+      "Pain in your back or side below the ribs (possible kidney infection)",
+      "Vomiting and unable to keep fluids down",
+      "Confusion (especially in older adults)"
+    ],
+    "specialty": "Urology",
+    "severity": "Medium",
+    "icd10": "N39.0"
+  },
+  "Gastroenteritis (Stomach Flu / Food Poisoning)": {
+    "description": "Inflammation of the stomach and intestines from a virus, bacteria or contaminated food. It causes diarrhoea, nausea, vomiting and stomach cramps, sometimes with mild fever.",
+    "typical_course": "Usually improves within 1-3 days and is gone within a week. The main danger is dehydration, especially in babies, young children and older adults.",
+    "urgency": "self_care",
+    "precautions": [
+      "Drink oral rehydration solution (ORS) - small sips often, especially after each loose stool or vomit",
+      "Wash hands with soap after the toilet and before handling food",
+      "Stay home until 48 hours after the last episode"
+    ],
+    "home_remedies": [
+      "Small sips of ORS, water, clear soups or diluted juice",
+      "Eat bland foods once you can: rice, bananas, toast, curd/yogurt, khichdi",
+      "Zinc supplements for children with diarrhoea, as advised by a health worker",
+      "Rest"
+    ],
+    "avoid": [
+      "Sugary fizzy drinks and undiluted juice (can worsen diarrhoea)",
+      "Fatty, spicy and fried food until recovered",
+      "Anti-diarrhoea medicines in children, or if there is blood in the stool or a high fever",
+      "Antibiotics unless prescribed"
+    ],
+    "see_doctor_if": [
+      "Diarrhoea lasts more than 3 days, or vomiting more than 1-2 days",
+      "A baby or older adult is affected",
+      "There is blood or mucus in the stool",
+      "High fever"
+    ],
+    "emergency_signs": [
+      "Signs of dehydration: very dry mouth, no urine for 8+ hours, dizziness on standing, sunken eyes",
+      "Can't keep any fluids down",
+      "Severe, constant stomach pain",
+      "Blood in vomit or black stools",
+      "Drowsy, floppy or unresponsive child"
+    ],
+    "specialty": "Gastroenterology",
+    "severity": "Low",
+    "icd10": "A09"
+  },
+  "Viral Hepatitis (Hepatitis A/E, Jaundice)": {
+    "description": "A liver infection usually caught from contaminated food or water. It causes tiredness, loss of appetite, nausea, pain under the right ribs, dark urine, pale stools and yellow skin or eyes (jaundice).",
+    "typical_course": "Most people recover fully in 4-8 weeks with rest. Rarely it causes severe liver failure - and hepatitis E is dangerous in pregnancy.",
+    "urgency": "soon",
+    "precautions": [
+      "See a doctor within 1-2 days for liver blood tests (LFT) and hepatitis tests",
+      "Rest and drink plenty of safe fluids",
+      "Wash hands well - it spreads to others through food and water"
+    ],
+    "home_remedies": [
+      "Small, frequent, easy-to-digest meals; a normal (not fat-free) diet is fine",
+      "Rest until energy returns",
+      "Boiled or bottled water"
+    ],
+    "avoid": [
+      "Alcohol completely until your doctor says the liver has recovered",
+      "Paracetamol above the dose your doctor advises, and herbal or 'liver detox' remedies",
+      "Preparing food for others while unwell"
+    ],
+    "see_doctor_if": [
+      "Your skin or eyes turn yellow",
+      "You are pregnant",
+      "Symptoms last more than 2 weeks"
+    ],
+    "emergency_signs": [
+      "Confusion, unusual sleepiness or behaviour changes",
+      "Vomiting blood or black stools",
+      "Easy bruising or bleeding",
+      "Swelling of the belly",
+      "Jaundice in pregnancy"
+    ],
+    "specialty": "Gastroenterology",
+    "severity": "Medium",
+    "icd10": "B15"
+  },
+  "Possible Diabetes (needs a blood sugar test)": {
+    "description": "Your symptoms (such as passing a lot of urine, constant thirst, tiredness, blurred vision or slow-healing cuts) can be signs of high blood sugar. Diabetes cannot be diagnosed from symptoms - only a blood test can confirm or rule it out.",
+    "typical_course": "Type 2 diabetes develops slowly over years. Found early, it can be well controlled with diet, exercise and medicines, preventing damage to the eyes, kidneys, nerves and heart.",
+    "urgency": "soon",
+    "precautions": [
+      "Book a blood sugar test within the next week or two (fasting glucose or HbA1c) with a doctor or clinic",
+      "Write down your symptoms and how long you've had them",
+      "Know your family history and blood pressure"
+    ],
+    "home_remedies": [
+      "Drink water instead of sugary drinks",
+      "Cut down on sweets, white rice/bread and fried foods",
+      "Walk at least 30 minutes a day",
+      "Keep cuts clean and check your feet daily"
+    ],
+    "avoid": [
+      "Sugary drinks and juices",
+      "Assuming you're fine without a test - many people have no symptoms for years",
+      "Starting diabetes medicines or supplements without a diagnosis"
+    ],
+    "see_doctor_if": [
+      "You have any of these symptoms - get a blood test",
+      "You have a family history of diabetes or are overweight and over 35"
+    ],
+    "emergency_signs": [
+      "Vomiting, deep fast breathing, fruity-smelling breath or stomach pain with extreme thirst (diabetic ketoacidosis)",
+      "Confusion or extreme drowsiness",
+      "Severe dehydration"
+    ],
+    "specialty": "Endocrinology",
+    "severity": "Medium",
+    "icd10": "E11"
+  },
+  "Chickenpox": {
+    "description": "A very contagious virus (varicella) causing an itchy rash of spots that turn into fluid-filled blisters and then crust over, with mild fever and tiredness. Most common in children.",
+    "typical_course": "New spots appear for 3-5 days; all blisters crust within about a week. Usually mild in children, more severe in adults, pregnant women, newborns and people with weak immunity.",
+    "urgency": "self_care",
+    "precautions": [
+      "Stay home until every blister has crusted over (usually 5 days after the rash starts)",
+      "Use paracetamol for fever or discomfort",
+      "Keep away from pregnant women, newborns and people with weak immunity"
+    ],
+    "home_remedies": [
+      "Calamine lotion or cooling gels on the spots",
+      "Lukewarm baths (oatmeal or baking soda can soothe itching)",
+      "Loose cotton clothes",
+      "Trim children's nails to prevent scratching",
+      "Plenty of fluids"
+    ],
+    "avoid": [
+      "Ibuprofen - linked to serious skin infections in chickenpox",
+      "Aspirin in children (risk of Reye's syndrome)",
+      "Scratching blisters (scarring and infection)"
+    ],
+    "see_doctor_if": [
+      "You are an adult, pregnant, have a newborn with spots, or have weak immunity (antivirals may help if started early)",
+      "Spots become red, hot, swollen or painful (infection)",
+      "Fever lasts more than 4 days"
+    ],
+    "emergency_signs": [
+      "Difficulty breathing or chest pain",
+      "Stiff neck, severe headache, confusion or trouble walking",
+      "Spots that bleed or a rash that looks like bruising",
+      "A child who is very drowsy or dehydrated"
+    ],
+    "specialty": "General Medicine",
+    "severity": "Low",
+    "icd10": "B01"
+  },
+  "Measles": {
+    "description": "A highly contagious virus causing high fever, cough, runny nose and red watery eyes, followed by a red-brown rash that starts on the face/behind the ears and spreads down the body. Tiny white spots inside the cheeks can appear first.",
+    "typical_course": "The rash lasts about a week. Complications (pneumonia, ear infections, brain inflammation) are common in young children, malnourished people and adults. The MMR vaccine prevents it.",
+    "urgency": "soon",
+    "precautions": [
+      "Call a doctor or clinic BEFORE going in, so they can avoid spreading it in the waiting room",
+      "Stay isolated until 4 days after the rash appears",
+      "Children should receive vitamin A as advised by a health worker",
+      "Paracetamol for fever"
+    ],
+    "home_remedies": [
+      "Rest and plenty of fluids",
+      "Dim lights if the eyes are sensitive",
+      "Wipe crusty eyes gently with clean, damp cotton"
+    ],
+    "avoid": [
+      "Aspirin in children",
+      "Contact with babies, pregnant women and unvaccinated people while infectious"
+    ],
+    "see_doctor_if": [
+      "You suspect measles - it should be confirmed and reported",
+      "Ear pain, or fever returning after it settled"
+    ],
+    "emergency_signs": [
+      "Difficulty breathing or fast breathing",
+      "Seizures, confusion or extreme drowsiness",
+      "Unable to drink or signs of dehydration",
+      "Coughing up blood or chest pain"
+    ],
+    "specialty": "Infectious Disease",
+    "severity": "Medium",
+    "icd10": "B05"
+  }
+}

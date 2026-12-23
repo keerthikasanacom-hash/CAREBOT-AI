@@ -1,0 +1,8 @@
+# Extra packages needed only to TRAIN the models; the backend API runs the
+# exported models with NumPy (disease MLP) and onnxruntime (skin CNN).
+#
+#   pip install -r backend/requirements.txt -r scripts/requirements-train.txt \
+#       --extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
+torchvision==0.29.2
+onnx==1.23.2

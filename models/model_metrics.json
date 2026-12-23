@@ -1,0 +1,38 @@
+{
+  "dataset": "DDXPlus (Fansi Tchango et al., NeurIPS 2022), CC-BY 4.0, extended with 12 knowledge-based CareBot conditions (scripts/build_extended_dataset.py)",
+  "model": "LogisticRegression (multinomial), trained with sparse-symptom augmentation",
+  "n_classes": 61,
+  "n_features": 277,
+  "n_train_patients": 1265602,
+  "n_train_rows_after_augmentation": 3796806,
+  "n_test_patients": 165729,
+  "test_metrics": {
+    "full": {
+      "top1": 0.9929825196555823,
+      "top3": 0.9998612192193279
+    },
+    "user_2_5": {
+      "top1": 0.7826149919446808,
+      "top3": 0.934290317325272
+    },
+    "user_3_6rf": {
+      "top1": 0.9438179196157582,
+      "top3": 0.993923815385358
+    }
+  },
+  "metric_notes": {
+    "full": "all findings of each test patient (DDXPlus is simulated, so this is optimistic)",
+    "user_2_5": "2-5 random symptoms, no risk factors - closest to real CareBot usage",
+    "user_3_6rf": "3-6 random symptoms plus about half of the risk factors"
+  },
+  "weakest_conditions_f1_user_2_5": {
+    "Acute Sinusitis": 0.307,
+    "Possible Heart Attack (NSTEMI / STEMI)": 0.509,
+    "Dengue Fever": 0.568,
+    "Unstable Angina": 0.573,
+    "Typhoid Fever": 0.581,
+    "Stable Angina": 0.595,
+    "Boerhaave Syndrome (Esophageal Rupture)": 0.61,
+    "Malaria": 0.613
+  }
+}

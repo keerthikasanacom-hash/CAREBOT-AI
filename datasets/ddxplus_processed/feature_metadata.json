@@ -1,0 +1,1194 @@
+{
+  "fever": {
+    "group": "symptom",
+    "source": "E_91",
+    "question": "Do you have a fever (either felt or measured with a thermometer)?"
+  },
+  "pain": {
+    "group": "symptom",
+    "source": "E_53",
+    "question": "Do you have pain somewhere, related to your reason for consulting?"
+  },
+  "loss_of_consciousness": {
+    "group": "symptom",
+    "source": "E_159",
+    "question": "Did you lose consciousness?"
+  },
+  "skin_rash_or_lesion": {
+    "group": "symptom",
+    "source": "E_129",
+    "question": "Do you have any lesions, redness or problems on your skin that you believe are related to the condition you are consulting for?"
+  },
+  "pale_skin": {
+    "group": "symptom",
+    "source": "E_154",
+    "question": "Is your skin much paler than usual?"
+  },
+  "palpitations": {
+    "group": "symptom",
+    "source": "E_155",
+    "question": "Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations?"
+  },
+  "vomiting_blood": {
+    "group": "symptom",
+    "source": "E_210",
+    "question": "Have you recently thrown up blood or something resembling coffee beans?"
+  },
+  "black_stools": {
+    "group": "symptom",
+    "source": "E_140",
+    "question": "Have you recently had stools that were black (like coal)?"
+  },
+  "diarrhea": {
+    "group": "symptom",
+    "source": "E_51",
+    "question": "Have you had diarrhea or an increase in stool frequency?"
+  },
+  "choking_sensation": {
+    "group": "symptom",
+    "source": "E_75",
+    "question": "Do you feel like you are (or were) choking or suffocating?"
+  },
+  "fatigue": {
+    "group": "symptom",
+    "source": "E_89",
+    "question": "Do you constantly feel fatigued or do you have non-restful sleep?"
+  },
+  "irritability": {
+    "group": "symptom",
+    "source": "E_114",
+    "question": "Are you more irritable or has your mood been very unstable recently?"
+  },
+  "feeling_faint": {
+    "group": "symptom",
+    "source": "E_82",
+    "question": "Do you feel lightheaded and dizzy or do you feel like you are about to faint?"
+  },
+  "nausea": {
+    "group": "symptom",
+    "source": "E_148",
+    "question": "Are you feeling nauseous or do you feel like vomiting?"
+  },
+  "chills": {
+    "group": "symptom",
+    "source": "E_94",
+    "question": "Have you had chills or shivers?"
+  },
+  "pain_worse_on_deep_breath": {
+    "group": "symptom",
+    "source": "E_220",
+    "question": "Do you have pain that is increased when you breathe in deeply?"
+  },
+  "loss_of_appetite_or_early_fullness": {
+    "group": "symptom",
+    "source": "E_161",
+    "question": "Have you recently had a loss of appetite or do you get full more quickly then usually?"
+  },
+  "blood_in_stool": {
+    "group": "symptom",
+    "source": "E_179",
+    "question": "Have you noticed light red blood or blood clots in your stool?"
+  },
+  "unintentional_weight_loss": {
+    "group": "symptom",
+    "source": "E_162",
+    "question": "Have you had an involuntary weight loss over the last 3 months?"
+  },
+  "heartburn": {
+    "group": "symptom",
+    "source": "E_173",
+    "question": "Do you have a burning sensation that starts in your stomach then goes up into your throat, and can be associated with a bitter taste in your mouth?"
+  },
+  "pain_better_leaning_forward": {
+    "group": "symptom",
+    "source": "E_33",
+    "question": "Do you have pain that improves when you lean forward?"
+  },
+  "symptoms_worse_with_exertion": {
+    "group": "symptom",
+    "source": "E_218",
+    "question": "Do you have symptoms that are increased with physical exertion but alleviated with rest?"
+  },
+  "numbness_in_feet": {
+    "group": "symptom",
+    "source": "E_93",
+    "question": "Do you have numbness, loss of sensation or tingling in the feet?"
+  },
+  "shortness_of_breath": {
+    "group": "symptom",
+    "source": "E_66",
+    "question": "Are you experiencing shortness of breath or difficulty breathing in a significant way?"
+  },
+  "vaginal_discharge": {
+    "group": "symptom",
+    "source": "E_163",
+    "question": "Have you had any vaginal discharge?"
+  },
+  "bloating": {
+    "group": "symptom",
+    "source": "E_30",
+    "question": "Do you feel your abdomen is bloated or distended (swollen due to pressure from inside)?"
+  },
+  "watery_eyes": {
+    "group": "symptom",
+    "source": "E_127",
+    "question": "Do you feel that your eyes produce excessive tears?"
+  },
+  "runny_nose_or_congestion": {
+    "group": "symptom",
+    "source": "E_181",
+    "question": "Do you have nasal congestion or a clear runny nose?"
+  },
+  "severe_fatigue": {
+    "group": "symptom",
+    "source": "E_88",
+    "question": "Do you feel so tired that you are unable to do your usual activities or are you stuck in your bed all day long?"
+  },
+  "seizure": {
+    "group": "symptom",
+    "source": "E_43",
+    "question": "Have you lost consciousness associated with violent and sustained muscle contractions or had an absence episode?"
+  },
+  "facial_weakness_one_side": {
+    "group": "symptom",
+    "source": "E_156",
+    "question": "Have you had weakness or paralysis on one side of the face, which may still be present or completely resolved?"
+  },
+  "muscle_pain": {
+    "group": "symptom",
+    "source": "E_144",
+    "question": "Do you have diffuse (widespread) muscle pain?"
+  },
+  "pain_worse_with_movement": {
+    "group": "symptom",
+    "source": "E_216",
+    "question": "Do you have pain that is increased with movement?"
+  },
+  "cough": {
+    "group": "symptom",
+    "source": "E_201",
+    "question": "Do you have a cough?"
+  },
+  "symptoms_worse_lying_down": {
+    "group": "symptom",
+    "source": "E_217",
+    "question": "Are your symptoms worse when lying down and alleviated while sitting up?"
+  },
+  "symptoms_worse_after_eating": {
+    "group": "symptom",
+    "source": "E_215",
+    "question": "Do you have symptoms that get worse after eating?"
+  },
+  "breathless_on_minimal_effort": {
+    "group": "symptom",
+    "source": "E_64",
+    "question": "Do you feel out of breath with minimal physical effort?"
+  },
+  "weight_gain": {
+    "group": "symptom",
+    "source": "E_96",
+    "question": "Have you gained weight recently?"
+  },
+  "excessive_sweating": {
+    "group": "symptom",
+    "source": "E_50",
+    "question": "Have you had significantly increased sweating?"
+  },
+  "sore_throat": {
+    "group": "symptom",
+    "source": "E_97",
+    "question": "Do you have a sore throat?"
+  },
+  "swollen_lymph_nodes": {
+    "group": "symptom",
+    "source": "E_9",
+    "question": "Do you have swollen or painful lymph nodes?"
+  },
+  "dizziness": {
+    "group": "symptom",
+    "source": "E_76",
+    "question": "Do you feel slightly dizzy or lightheaded?"
+  },
+  "difficulty_swallowing": {
+    "group": "symptom",
+    "source": "E_65",
+    "question": "Do you have difficulty swallowing, or have a feeling of discomfort/blockage when swallowing?"
+  },
+  "red_eyes": {
+    "group": "symptom",
+    "source": "E_74",
+    "question": "Have you noticed a diffuse (widespread) redness in one or both eyes?"
+  },
+  "jaw_pain_or_lockjaw": {
+    "group": "symptom",
+    "source": "E_205",
+    "question": "Do you suddenly have difficulty or an inability to open your mouth or have jaw pain when opening it?"
+  },
+  "difficulty_speaking": {
+    "group": "symptom",
+    "source": "E_63",
+    "question": "Do you have difficulty articulating words/speaking?"
+  },
+  "brief_suffocation_episodes": {
+    "group": "symptom",
+    "source": "E_128",
+    "question": "Have you ever felt like you were suffocating for a very short time associated with inability to breathe or speak?"
+  },
+  "excess_saliva": {
+    "group": "symptom",
+    "source": "E_190",
+    "question": "Have you noticed that you produce more saliva than usual?"
+  },
+  "confusion": {
+    "group": "symptom",
+    "source": "E_39",
+    "question": "Have you felt confused or disorientated lately?"
+  },
+  "hoarse_voice": {
+    "group": "symptom",
+    "source": "E_212",
+    "question": "Have you noticed that the tone of your voice has become deeper, softer or hoarse?"
+  },
+  "mouth_ulcers": {
+    "group": "symptom",
+    "source": "E_206",
+    "question": "Do you have painful mouth ulcers or sores?"
+  },
+  "double_vision": {
+    "group": "symptom",
+    "source": "E_52",
+    "question": "Do you have the perception of seeing two images of a single object seen overlapping or adjacent to each other (double vision)?"
+  },
+  "coughing_fits": {
+    "group": "symptom",
+    "source": "E_203",
+    "question": "Do you have intense coughing fits?"
+  },
+  "jaw_weakness": {
+    "group": "symptom",
+    "source": "E_38",
+    "question": "Do you have pain or weakness in your jaw?"
+  },
+  "drooping_eyelids": {
+    "group": "symptom",
+    "source": "E_172",
+    "question": "Do you have a hard time opening/raising one or both eyelids?"
+  },
+  "weakness_in_arms_or_legs": {
+    "group": "symptom",
+    "source": "E_84",
+    "question": "Do you feel weakness in both arms and/or both legs?"
+  },
+  "weakness_worse_with_fatigue": {
+    "group": "symptom",
+    "source": "E_90",
+    "question": "Do your symptoms of muscle weakness increase with fatigue and/or stress?"
+  },
+  "vomiting": {
+    "group": "symptom",
+    "source": "E_211",
+    "question": "Have you vomited several times or have you made several efforts to vomit?"
+  },
+  "vomiting_after_coughing": {
+    "group": "symptom",
+    "source": "E_166",
+    "question": "Did you vomit after coughing?"
+  },
+  "noisy_breathing_after_coughing": {
+    "group": "symptom",
+    "source": "E_112",
+    "question": "Do you wheeze while inhaling or is your breathing noisy after coughing spells?"
+  },
+  "unusual_bleeding_or_bruising": {
+    "group": "symptom",
+    "source": "E_178",
+    "question": "Have you noticed any unusual bleeding or bruising related to your consultation today?"
+  },
+  "swelling": {
+    "group": "symptom",
+    "source": "E_151",
+    "question": "Do you have swelling in one or more areas of your body?"
+  },
+  "coughing_blood": {
+    "group": "symptom",
+    "source": "E_45",
+    "question": "Have you been coughing up blood?"
+  },
+  "high_pitched_breathing": {
+    "group": "symptom",
+    "source": "E_194",
+    "question": "Have you noticed a high pitched sound when breathing in?"
+  },
+  "facial_or_eye_muscle_weakness": {
+    "group": "symptom",
+    "source": "E_83",
+    "question": "Have you noticed weakness in your facial muscles and/or eyes?"
+  },
+  "tingling_limbs_and_mouth": {
+    "group": "symptom",
+    "source": "E_157",
+    "question": "Have you recently had numbness, loss of sensation or tingling, in both arms and legs and around your mouth?"
+  },
+  "limb_or_face_paralysis": {
+    "group": "symptom",
+    "source": "E_176",
+    "question": "Did you previously, or do you currently, have any weakness/paralysis in one or more of your limbs or in your face?"
+  },
+  "allergen_exposure": {
+    "group": "symptom",
+    "source": "E_42",
+    "question": "Have you been in contact with or ate something that you have an allergy to?"
+  },
+  "wheezing": {
+    "group": "symptom",
+    "source": "E_214",
+    "question": "Have you noticed a wheezing sound when you exhale?"
+  },
+  "able_to_pass_stool_or_gas": {
+    "group": "symptom",
+    "source": "E_150",
+    "question": "Have you been able to pass stools or gas since your symptoms increased?"
+  },
+  "decreased_appetite": {
+    "group": "symptom",
+    "source": "E_32",
+    "question": "Do you have a decrease in appetite?"
+  },
+  "pain_worse_with_cough_or_straining": {
+    "group": "symptom",
+    "source": "E_221",
+    "question": "Are the symptoms or pain increased with coughing, with an effort like lifting a weight or from forcing a bowel movement?"
+  },
+  "whooping_cough": {
+    "group": "symptom",
+    "source": "E_202",
+    "question": "Does the person have a whooping cough?"
+  },
+  "symptoms_worse_at_night": {
+    "group": "symptom",
+    "source": "E_219",
+    "question": "Are your symptoms more prominent at night?"
+  },
+  "itchy_eyes": {
+    "group": "symptom",
+    "source": "E_170",
+    "question": "Do you have severe itching in one or both eyes?"
+  },
+  "coloured_sputum": {
+    "group": "symptom",
+    "source": "E_77",
+    "question": "Do you have a cough that produces colored or more abundant sputum than usual?"
+  },
+  "symptoms_worsening_over_2_weeks": {
+    "group": "symptom",
+    "source": "E_13",
+    "question": "Do you find that your symptoms have worsened over the last 2 weeks and that progressively less effort is required to cause the symptoms?"
+  },
+  "chest_pain_at_rest": {
+    "group": "symptom",
+    "source": "E_14",
+    "question": "Do you have chest pain even at rest?"
+  },
+  "itchy_nose_or_throat": {
+    "group": "symptom",
+    "source": "E_169",
+    "question": "Is your nose or the back of your throat itchy?"
+  },
+  "numbness_or_tingling": {
+    "group": "symptom",
+    "source": "E_177",
+    "question": "Do you currently, or did you ever, have numbness, loss of sensitivity or tingling anywhere on your body?"
+  },
+  "general_malaise": {
+    "group": "symptom",
+    "source": "E_175",
+    "question": "Have you noticed any new fatigue, generalized and vague discomfort, diffuse (widespread) muscle aches or a change in your general well-being related to your consultation today?"
+  },
+  "weight_or_appetite_loss": {
+    "group": "symptom",
+    "source": "E_174",
+    "question": "Have you been unintentionally losing weight or have you lost your appetite?"
+  },
+  "heavy_menstrual_periods": {
+    "group": "symptom",
+    "source": "E_145",
+    "question": "Do you have very abundant or very long menstruation periods?"
+  },
+  "sudden_red_cheeks": {
+    "group": "symptom",
+    "source": "E_92",
+    "question": "Did your cheeks suddenly turn red?"
+  },
+  "stiff_neck": {
+    "group": "symptom",
+    "source": "E_192",
+    "question": "Do you feel that muscle spasms or soreness in your neck are keeping you from turning your head to one side?"
+  },
+  "pale_stools_dark_urine": {
+    "group": "symptom",
+    "source": "E_188",
+    "question": "Do you have pale stools and dark urine?"
+  },
+  "irregular_heartbeat": {
+    "group": "symptom",
+    "source": "E_164",
+    "question": "Do you feel your heart is beating very irregularly or in a disorganized pattern?"
+  },
+  "muscle_spasms": {
+    "group": "symptom",
+    "source": "E_193",
+    "question": "Do you have annoying muscle spasms in your face, neck or any other part of your body?"
+  },
+  "tongue_protrusion": {
+    "group": "symptom",
+    "source": "E_168",
+    "question": "Do you have trouble keeping your tongue in your mouth?"
+  },
+  "uncontrolled_eye_movement": {
+    "group": "symptom",
+    "source": "E_180",
+    "question": "Are you unable to control the direction of your eyes?"
+  },
+  "waking_up_breathless": {
+    "group": "symptom",
+    "source": "E_67",
+    "question": "Do you have bouts of choking or shortness of breath that wake you up at night?"
+  },
+  "feeling_detached": {
+    "group": "symptom",
+    "source": "E_171",
+    "question": "Do you feel like you are detached from your own body or your surroundings?"
+  },
+  "fear_of_dying": {
+    "group": "symptom",
+    "source": "E_111",
+    "question": "Do you feel like you are dying or were you afraid that you were about do die?"
+  },
+  "green_or_yellow_nasal_discharge": {
+    "group": "symptom",
+    "source": "E_182",
+    "question": "Do you have greenish or yellowish nasal discharge?"
+  },
+  "loss_of_smell": {
+    "group": "symptom",
+    "source": "E_103",
+    "question": "Have you lost your sense of smell?"
+  },
+  "pauses_in_breathing_during_sleep": {
+    "group": "symptom",
+    "source": "E_23",
+    "question": "Do you ever temporarily stop breathing while you’re asleep?"
+  },
+  "anxiety": {
+    "group": "risk_factor",
+    "source": "E_16",
+    "question": "Do you feel anxious?"
+  },
+  "consulting_for_high_blood_pressure": {
+    "group": "risk_factor",
+    "source": "E_102",
+    "question": "Are you consulting because you have high blood pressure?"
+  },
+  "surgery_in_last_month": {
+    "group": "risk_factor",
+    "source": "E_196",
+    "question": "Have you had surgery within the last month?"
+  },
+  "heavy_alcohol_use": {
+    "group": "risk_factor",
+    "source": "E_78",
+    "question": "Do you drink alcohol excessively or do you have an addiction to alcohol?"
+  },
+  "taking_anticoagulants": {
+    "group": "risk_factor",
+    "source": "E_146",
+    "question": "Are you taking any new oral anticoagulants ((NOACs)?"
+  },
+  "history_of_heart_attack_or_angina": {
+    "group": "risk_factor",
+    "source": "E_105",
+    "question": "Have you ever had a heart attack or do you have angina (chest pain)?"
+  },
+  "poor_circulation": {
+    "group": "risk_factor",
+    "source": "E_108",
+    "question": "Do you have a problem with poor circulation?"
+  },
+  "high_blood_pressure": {
+    "group": "risk_factor",
+    "source": "E_104",
+    "question": "Do you have high blood pressure or do you take medications to treat high blood pressure?"
+  },
+  "smoker": {
+    "group": "risk_factor",
+    "source": "E_79",
+    "question": "Do you smoke cigarettes?"
+  },
+  "high_cholesterol": {
+    "group": "risk_factor",
+    "source": "E_71",
+    "question": "Do you have high cholesterol or do you take medications to treat high cholesterol?"
+  },
+  "contact_with_sick_person": {
+    "group": "risk_factor",
+    "source": "E_41",
+    "question": "Have you been in contact with a person with similar symptoms in the past 2 weeks?"
+  },
+  "taking_hormones": {
+    "group": "risk_factor",
+    "source": "E_100",
+    "question": "Do you currently take hormones?"
+  },
+  "diabetes": {
+    "group": "risk_factor",
+    "source": "E_69",
+    "question": "Do you have diabetes?"
+  },
+  "pregnant": {
+    "group": "risk_factor",
+    "source": "E_167",
+    "question": "Do you think you are pregnant or are you currently pregnant?"
+  },
+  "unprotected_sex_multiple_partners": {
+    "group": "risk_factor",
+    "source": "E_115",
+    "question": "Have you had unprotected sex with more than one partner in the last 6 months?"
+  },
+  "overweight": {
+    "group": "risk_factor",
+    "source": "E_70",
+    "question": "Are you significantly overweight compared to people of the same height as you?"
+  },
+  "taking_nsaids": {
+    "group": "risk_factor",
+    "source": "E_10",
+    "question": "Are you currently taking or have you recently taken anti-inflammatory drugs (NSAIDs)?"
+  },
+  "family_history_of_pneumothorax": {
+    "group": "risk_factor",
+    "source": "E_165",
+    "question": "Have any of your family members ever had a pneumothorax?"
+  },
+  "on_dialysis": {
+    "group": "risk_factor",
+    "source": "E_8",
+    "question": "Do you currently undergo dialysis?"
+  },
+  "family_history_of_cluster_headache": {
+    "group": "risk_factor",
+    "source": "E_25",
+    "question": "Have any of your family members been diagnosed with cluster headaches?"
+  },
+  "taking_vasodilators": {
+    "group": "risk_factor",
+    "source": "E_184",
+    "question": "Do you take medication that dilates your blood vessels?"
+  },
+  "history_of_head_trauma": {
+    "group": "risk_factor",
+    "source": "E_185",
+    "question": "Have you ever had a head trauma?"
+  },
+  "history_of_migraine": {
+    "group": "risk_factor",
+    "source": "E_99",
+    "question": "Have you ever had a migraine or is a member of your family known to have migraines?"
+  },
+  "history_of_stroke": {
+    "group": "risk_factor",
+    "source": "E_107",
+    "question": "Have you ever had a stroke?"
+  },
+  "prone_to_allergies": {
+    "group": "risk_factor",
+    "source": "E_226",
+    "question": "Are you more likely to develop common allergies than the general population?"
+  },
+  "stimulant_drug_use": {
+    "group": "risk_factor",
+    "source": "E_62",
+    "question": "Do you regularly take stimulant drugs?"
+  },
+  "attends_daycare": {
+    "group": "risk_factor",
+    "source": "E_49",
+    "question": "Do you attend or work in a daycare?"
+  },
+  "parkinsons_disease": {
+    "group": "risk_factor",
+    "source": "E_95",
+    "question": "Do you have Parkinson’s disease?"
+  },
+  "metastatic_cancer": {
+    "group": "risk_factor",
+    "source": "E_37",
+    "question": "Do you have metastatic cancer?"
+  },
+  "osteoporosis_treatment": {
+    "group": "risk_factor",
+    "source": "E_153",
+    "question": "Are you being treated for osteoporosis?"
+  },
+  "history_of_asthma": {
+    "group": "risk_factor",
+    "source": "E_124",
+    "question": "Do you have asthma or have you ever had to use a bronchodilator in the past?"
+  },
+  "hiatal_hernia": {
+    "group": "risk_factor",
+    "source": "E_98",
+    "question": "Do you have a hiatal hernia?"
+  },
+  "recent_cold": {
+    "group": "risk_factor",
+    "source": "E_116",
+    "question": "Have you had a cold in the last 2 weeks?"
+  },
+  "lives_with_4_or_more_people": {
+    "group": "risk_factor",
+    "source": "E_48",
+    "question": "Do you live with 4 or more people?"
+  },
+  "hiv_positive": {
+    "group": "risk_factor",
+    "source": "E_2",
+    "question": "Are you infected with the human immunodeficiency virus (HIV)?"
+  },
+  "immunosuppressed": {
+    "group": "risk_factor",
+    "source": "E_227",
+    "question": "Are you immunosuppressed?"
+  },
+  "intravenous_drug_use": {
+    "group": "risk_factor",
+    "source": "E_61",
+    "question": "Are you currently using intravenous drugs?"
+  },
+  "inflammatory_bowel_disease": {
+    "group": "risk_factor",
+    "source": "E_47",
+    "question": "Do you suffer from Crohn’s disease or ulcerative colitis (UC)?"
+  },
+  "history_of_sti": {
+    "group": "risk_factor",
+    "source": "E_27",
+    "question": "Have you ever had a sexually transmitted infection?"
+  },
+  "exercises_regularly": {
+    "group": "risk_factor",
+    "source": "E_143",
+    "question": "Do you exercise regularly, 4 times per week or more?"
+  },
+  "former_smoker": {
+    "group": "risk_factor",
+    "source": "E_191",
+    "question": "Are you a former smoker?"
+  },
+  "underweight": {
+    "group": "risk_factor",
+    "source": "E_208",
+    "question": "Is your BMI less than 18.5, or are you underweight?"
+  },
+  "liver_cirrhosis": {
+    "group": "risk_factor",
+    "source": "E_126",
+    "question": "Do you have liver cirrhosis?"
+  },
+  "partner_hiv_positive": {
+    "group": "risk_factor",
+    "source": "E_189",
+    "question": "Have you had sexual intercourse with an HIV-positive partner in the past 12 months?"
+  },
+  "poor_diet": {
+    "group": "risk_factor",
+    "source": "E_7",
+    "question": "Do you have a poor diet?"
+  },
+  "history_of_anemia": {
+    "group": "risk_factor",
+    "source": "E_24",
+    "question": "Have you ever had a diagnosis of anemia?"
+  },
+  "family_history_of_anemia": {
+    "group": "risk_factor",
+    "source": "E_26",
+    "question": "Do you have any family members who have been diagnosed with anemia?"
+  },
+  "chronic_kidney_failure": {
+    "group": "risk_factor",
+    "source": "E_113",
+    "question": "Do you have chronic kidney failure?"
+  },
+  "premature_birth": {
+    "group": "risk_factor",
+    "source": "E_160",
+    "question": "Were you born prematurely or did you suffer any complication at birth?"
+  },
+  "family_history_of_myasthenia_gravis": {
+    "group": "risk_factor",
+    "source": "E_28",
+    "question": "Are there any members of your family who have been diagnosed myasthenia gravis?"
+  },
+  "rheumatoid_arthritis": {
+    "group": "risk_factor",
+    "source": "E_20",
+    "question": "Do you have Rheumatoid Arthritis?"
+  },
+  "history_of_depression": {
+    "group": "risk_factor",
+    "source": "E_80",
+    "question": "Have you ever been diagnosed with depression?"
+  },
+  "contact_with_whooping_cough": {
+    "group": "risk_factor",
+    "source": "E_40",
+    "question": "Have you been in contact with someone who has had pertussis (whoooping cough)?"
+  },
+  "recent_viral_infection": {
+    "group": "risk_factor",
+    "source": "E_0",
+    "question": "Have you recently had a viral infection?"
+  },
+  "recent_antibiotics_for_ear_infection": {
+    "group": "risk_factor",
+    "source": "E_1",
+    "question": "Are you currently being treated or have you recently been treated with an oral antibiotic for an ear infection?"
+  },
+  "active_cancer": {
+    "group": "risk_factor",
+    "source": "E_34",
+    "question": "Do you have an active cancer?"
+  },
+  "vaccinations_up_to_date": {
+    "group": "risk_factor",
+    "source": "E_209",
+    "question": "Are your vaccinations up to date?"
+  },
+  "heart_defect": {
+    "group": "risk_factor",
+    "source": "E_139",
+    "question": "Do you have a known heart defect?"
+  },
+  "hyperthyroidism": {
+    "group": "risk_factor",
+    "source": "E_19",
+    "question": "Have you been diagnosed with hyperthyroidism?"
+  },
+  "severe_copd": {
+    "group": "risk_factor",
+    "source": "E_31",
+    "question": "Do you have severe Chronic Obstructive Pulmonary Disease (COPD)?"
+  },
+  "heart_valve_problem": {
+    "group": "risk_factor",
+    "source": "E_22",
+    "question": "Do you have a known issue with one of your heart valves?"
+  },
+  "energy_drinks": {
+    "group": "risk_factor",
+    "source": "E_60",
+    "question": "Do you consume energy drinks regularly?"
+  },
+  "coffee_or_tea_drinker": {
+    "group": "risk_factor",
+    "source": "E_35",
+    "question": "Do you regularly drink coffee or tea?"
+  },
+  "recent_decongestants": {
+    "group": "risk_factor",
+    "source": "E_213",
+    "question": "Have you recently taken decongestants or other substances that may have stimulant effects?"
+  },
+  "severe_food_allergy": {
+    "group": "risk_factor",
+    "source": "E_12",
+    "question": "Do you have a known severe food allergy?"
+  },
+  "taking_corticosteroids": {
+    "group": "risk_factor",
+    "source": "E_44",
+    "question": "Do you take corticosteroids?"
+  },
+  "family_history_of_croup": {
+    "group": "risk_factor",
+    "source": "E_4",
+    "question": "Have you or any member of your family ever had croup?"
+  },
+  "chronic_anxiety": {
+    "group": "risk_factor",
+    "source": "E_81",
+    "question": "Do you suffer from chronic anxiety?"
+  },
+  "history_of_dvt": {
+    "group": "risk_factor",
+    "source": "E_109",
+    "question": "Have you ever had deep vein thrombosis (DVT)?"
+  },
+  "bedridden_recently": {
+    "group": "risk_factor",
+    "source": "E_110",
+    "question": "Have you been unable to move or get up for more than 3 consecutive days within the last 4 weeks?"
+  },
+  "asian_descent": {
+    "group": "risk_factor",
+    "source": "E_17",
+    "question": "Are you of Asian descent?"
+  },
+  "cystic_fibrosis": {
+    "group": "risk_factor",
+    "source": "E_18",
+    "question": "Do you have cystic fibrosis?"
+  },
+  "history_of_pneumonia": {
+    "group": "risk_factor",
+    "source": "E_118",
+    "question": "Have you ever had pneumonia?"
+  },
+  "copd": {
+    "group": "risk_factor",
+    "source": "E_123",
+    "question": "Do you have a chronic obstructive pulmonary disease (COPD)?"
+  },
+  "lives_in_big_city": {
+    "group": "risk_factor",
+    "source": "E_207",
+    "question": "Do you live in in a big city?"
+  },
+  "family_history_of_allergies": {
+    "group": "risk_factor",
+    "source": "E_86",
+    "question": "Do you have any close family members who suffer from allergies (any type), hay fever or eczema?"
+  },
+  "family_history_of_asthma": {
+    "group": "risk_factor",
+    "source": "E_87",
+    "question": "Do you have any family members who have asthma?"
+  },
+  "early_first_period": {
+    "group": "risk_factor",
+    "source": "E_141",
+    "question": "Did you have your first menstrual period before the age of 12?"
+  },
+  "breastfed_over_9_months": {
+    "group": "risk_factor",
+    "source": "E_11",
+    "question": "Have you breastfed one of your children for more than 9 months?"
+  },
+  "sleep_apnea": {
+    "group": "risk_factor",
+    "source": "E_186",
+    "question": "Have you ever been diagnosed with obstructive sleep apnea (OSA)?"
+  },
+  "heart_failure": {
+    "group": "risk_factor",
+    "source": "E_106",
+    "question": "Do you have heart failure?"
+  },
+  "endocrine_disorder": {
+    "group": "risk_factor",
+    "source": "E_158",
+    "question": "Were you diagnosed with endocrine disease or a hormone dysfunction?"
+  },
+  "ate_dark_fish_or_swiss_cheese": {
+    "group": "risk_factor",
+    "source": "E_187",
+    "question": "Did you eat dark-fleshed fish (such as tuna) or Swiss cheese before the reaction occurred?"
+  },
+  "chronic_pancreatitis": {
+    "group": "risk_factor",
+    "source": "E_6",
+    "question": "Do you have chronic pancreatitis?"
+  },
+  "history_of_acid_reflux": {
+    "group": "risk_factor",
+    "source": "E_125",
+    "question": "Have you ever been diagnosed with gastroesophageal reflux?"
+  },
+  "history_of_pneumothorax": {
+    "group": "risk_factor",
+    "source": "E_21",
+    "question": "Have you ever had a spontaneous pneumothorax?"
+  },
+  "secondhand_smoke": {
+    "group": "risk_factor",
+    "source": "E_222",
+    "question": "Are you exposed to secondhand cigarette smoke on a daily basis?"
+  },
+  "recent_antipsychotics": {
+    "group": "risk_factor",
+    "source": "E_15",
+    "question": "Have you started or taken any antipsychotic medication within the last 7 days?"
+  },
+  "recent_iv_im_sedation": {
+    "group": "risk_factor",
+    "source": "E_147",
+    "question": "Have you been treated in hospital recently for nausea, agitation, intoxication or aggressive behavior and received medication via an intravenous or intramuscular route?"
+  },
+  "lymph_nodes_removed": {
+    "group": "risk_factor",
+    "source": "E_137",
+    "question": "Have you ever had surgery to remove lymph nodes?"
+  },
+  "taking_calcium_channel_blockers": {
+    "group": "risk_factor",
+    "source": "E_149",
+    "question": "Do you take a calcium channel blockers (medication)?"
+  },
+  "kidney_protein_loss": {
+    "group": "risk_factor",
+    "source": "E_197",
+    "question": "Do you have a known kidney problem resulting in an inability to retain proteins?"
+  },
+  "history_of_pericarditis": {
+    "group": "risk_factor",
+    "source": "E_3",
+    "question": "Have you ever had a pericarditis?"
+  },
+  "family_history_of_psychiatric_illness": {
+    "group": "risk_factor",
+    "source": "E_29",
+    "question": "Do any members of your immediate family have a psychiatric illness?"
+  },
+  "family_history_of_early_heart_disease": {
+    "group": "risk_factor",
+    "source": "E_225",
+    "question": "Do you have close family members who had a cardiovascular disease problem before the age of 50?"
+  },
+  "ebola_contact": {
+    "group": "risk_factor",
+    "source": "E_73",
+    "question": "In the last month, have you been in contact with anyone infected with the Ebola virus?"
+  },
+  "fibromyalgia": {
+    "group": "risk_factor",
+    "source": "E_138",
+    "question": "Do you suffer from fibromyalgia?"
+  },
+  "hospitalized_for_asthma": {
+    "group": "risk_factor",
+    "source": "E_101",
+    "question": "Have you been hospitalized for an asthma attack in the past year?"
+  },
+  "frequent_asthma_attacks": {
+    "group": "risk_factor",
+    "source": "E_46",
+    "question": "Have you had 2 or more asthma attacks in the past year?"
+  },
+  "chronic_sinusitis": {
+    "group": "risk_factor",
+    "source": "E_119",
+    "question": "Have you been diagnosed with chronic sinusitis?"
+  },
+  "copd_flare_ups": {
+    "group": "risk_factor",
+    "source": "E_72",
+    "question": "Have you had one or several flare ups of chronic obstructive pulmonary disease (COPD) in the past year?"
+  },
+  "works_in_agriculture": {
+    "group": "risk_factor",
+    "source": "E_198",
+    "question": "Do you work in agriculture?"
+  },
+  "works_in_mining": {
+    "group": "risk_factor",
+    "source": "E_200",
+    "question": "Do you work in the mining sector?"
+  },
+  "works_in_construction": {
+    "group": "risk_factor",
+    "source": "E_199",
+    "question": "Do you work in construction?"
+  },
+  "deviated_septum": {
+    "group": "risk_factor",
+    "source": "E_121",
+    "question": "Do you have a deviated nasal septum?"
+  },
+  "nasal_polyps": {
+    "group": "risk_factor",
+    "source": "E_120",
+    "question": "Do you have polyps in your nose?"
+  },
+  "mother_has_asthma": {
+    "group": "risk_factor",
+    "source": "E_142",
+    "question": "Does your mother suffer from asthma?"
+  },
+  "lives_in_suburbs": {
+    "group": "risk_factor",
+    "source": "E_195",
+    "question": "Do you live in the suburbs?"
+  },
+  "lives_in_rural_area": {
+    "group": "risk_factor",
+    "source": "E_183",
+    "question": "Do you live in a rural area?"
+  },
+  "family_history_of_lung_cancer": {
+    "group": "risk_factor",
+    "source": "E_224",
+    "question": "Do you have family members who have had lung cancer?"
+  },
+  "family_history_of_pancreatic_cancer": {
+    "group": "risk_factor",
+    "source": "E_223",
+    "question": "Are there members of your family who have been diagnosed with pancreatic cancer?"
+  },
+  "history_of_fluid_in_lungs": {
+    "group": "risk_factor",
+    "source": "E_5",
+    "question": "Have you ever had fluid in your lungs?"
+  },
+  "pain_ear": {
+    "group": "symptom",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "pain_eye": {
+    "group": "symptom",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "pain_throat": {
+    "group": "symptom",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "pain_mouth_or_jaw": {
+    "group": "symptom",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "pain_face_or_sinus": {
+    "group": "symptom",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "pain_head": {
+    "group": "symptom",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "pain_neck": {
+    "group": "symptom",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "pain_back": {
+    "group": "symptom",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "pain_chest": {
+    "group": "symptom",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "pain_abdomen": {
+    "group": "symptom",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "pain_groin_or_pelvis": {
+    "group": "symptom",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "pain_arm_or_shoulder": {
+    "group": "symptom",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "pain_leg_or_foot": {
+    "group": "symptom",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "pain_radiates_to_mouth_or_jaw": {
+    "group": "symptom",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "pain_radiates_to_neck": {
+    "group": "symptom",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "pain_radiates_to_back": {
+    "group": "symptom",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "pain_radiates_to_arm_or_shoulder": {
+    "group": "symptom",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "pain_burning": {
+    "group": "symptom",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "pain_cramping": {
+    "group": "symptom",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "pain_pressure_or_heavy": {
+    "group": "symptom",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "pain_pulling": {
+    "group": "symptom",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "pain_sharp": {
+    "group": "symptom",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "pain_throbbing": {
+    "group": "symptom",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "severe_pain": {
+    "group": "symptom",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "sudden_onset_pain": {
+    "group": "symptom",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "itchy_rash": {
+    "group": "symptom",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "swollen_rash": {
+    "group": "symptom",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "peeling_skin": {
+    "group": "symptom",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "large_skin_lesion": {
+    "group": "symptom",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "swelling_face": {
+    "group": "symptom",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "swelling_legs_or_feet": {
+    "group": "symptom",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "swelling_mouth_or_lips": {
+    "group": "symptom",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "swelling_neck": {
+    "group": "symptom",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "swelling_throat": {
+    "group": "symptom",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "recent_travel_abroad": {
+    "group": "risk_factor",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "recent_travel_africa": {
+    "group": "risk_factor",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "recent_travel_asia": {
+    "group": "risk_factor",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  },
+  "recent_travel_latin_america": {
+    "group": "risk_factor",
+    "source": "derived from DDXPlus categorical/multi-choice evidence"
+  }
+}

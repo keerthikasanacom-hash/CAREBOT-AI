@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Env files
+.env
+
+# Database
+database/*.db
+database/uploaded_images/*
+!database/uploaded_images/.gitkeep
+
+# Models (regenerate via scripts/train_model.py, or keep if you want to ship a pretrained one)
+# models/*.joblib
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# DDXPlus raw download (~180MB) and processed matrices - regenerate with
+#   python scripts/prepare_ddxplus.py --download
+datasets/ddxplus_raw/
+datasets/ddxplus_processed/*.npz
+# DDXPlus + CareBot extension - regenerate with: python scripts/build_extended_dataset.py
+datasets/carebot_processed/*.npz
+
+# SCIN skin images (~400MB) - regenerate with: python scripts/prepare_scin.py
+datasets/scin_raw/
+datasets/scin_images/
+# Fitzpatrick17k atlas photos (third-party copyright, CC BY-NC-SA labels) - never commit;
+# regenerate with: python scripts/prepare_fitzpatrick.py
+datasets/fitz17k_raw/
+datasets/fitz17k_images/
+# Candidate / backup image models from experiments
+models/image_model_cand_*/
+models/image_model_v1_*/
